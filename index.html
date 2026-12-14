@@ -924,6 +924,47 @@ body.dark .audio-card {
   .audio-grid { grid-template-columns: 1fr; }
 }
 
+/* ===== MOBILE ROYAL BLUE GOLD BOTTOM NAV ===== */
+#mobileBottomNav{display:none}
+#bottomMorePanel{display:none}
+@media(max-width:600px){
+  body{padding-bottom:88px}
+  body #nav{display:none!important}
+  #mobileBottomNav{
+    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
+    position:fixed;bottom:0;left:0;right:0;z-index:1000;
+    padding:8px 5px calc(8px + env(safe-area-inset-bottom));
+    background:linear-gradient(135deg,#071a38f5,#102d59f5);
+    border-top:2px solid #d9ad48;
+    box-shadow:0 -5px 22px #0005;
+    backdrop-filter:blur(14px)
+  }
+  #mobileBottomNav button{
+    min-width:0;padding:8px 2px;border:1px solid transparent;
+    border-radius:12px;background:transparent;color:#ffe6a0;
+    font-size:11px;line-height:1.35;font-weight:700
+  }
+  #mobileBottomNav button.active{
+    color:#172342;background:linear-gradient(135deg,#ffe28b,#c58a24);
+    border-color:#fff0b5
+  }
+  #bottomMorePanel{
+    position:fixed;display:none;grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;left:10px;right:10px;bottom:83px;z-index:999;
+    max-height:55vh;overflow:auto;padding:12px;
+    background:linear-gradient(145deg,#102d59,#071a38);
+    border:1px solid #d9ad48;border-radius:18px;
+    box-shadow:0 8px 28px #0008
+  }
+  #bottomMorePanel.open{display:grid}
+  #bottomMorePanel button{
+    padding:11px 8px;border:1px solid #d9ad48;border-radius:12px;
+    background:#173d70;color:#ffe6a0;font-weight:650
+  }
+  #bottomMorePanel button.active{
+    background:linear-gradient(135deg,#ffe28b,#c58a24);color:#172342
+  }
+}
 </style>
 </head>
 <body>
@@ -1118,8 +1159,44 @@ body.dark .audio-card {
 const pages=[["home","होम"],["vachan","अनमोल वचन"],["jaap","नाम जाप"],["bhakti","भक्ति संसार"],["suvidha","भक्त सुविधाएँ"],["parivar","भक्त परिवार"],["live","Live Satsang"],["qa","प्रश्न-उत्तर"],["vrat","व्रत / एकादशी"],["radio","भजन Radio"],["wall","Wallpaper"],["seva","सेवा"],["gallery","दर्शन गैलरी"],["social","सोशल मीडिया"]];
 let current="home",count=Number(localStorage.getItem("jaapCount")||0),goal=Number(localStorage.getItem("jaapGoal")||108);
 const $=id=>document.getElementById(id);
-function navBuild(){ $("nav").innerHTML=pages.map(([id,label])=>`<button data-page="${id}" class="${id===current?'active':''}" onclick="showPage('${id}')">${label}</button>`).join("");}
-function showPage(id){current=id;document.querySelectorAll("main section").forEach(s=>s.classList.toggle("active",s.id===id));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));window.scrollTo({top:0,behavior:"smooth"});}
+function navBuild(){
+  $("nav").innerHTML=pages.map(([id,label])=>`<button data-page="${id}" class="${id===current?'active':''}" onclick="showPage('${id}')">${label}</button>`).join("");
+  let bottom=document.getElementById("mobileBottomNav");
+  if(!bottom){
+    bottom=document.createElement("div");
+    bottom.id="mobileBottomNav";
+    bottom.innerHTML=`
+      <button data-page="home" onclick="showPage('home')">🏠<br>होम</button>
+      <button data-page="bhakti" onclick="showPage('bhakti')">🌸<br>भक्ति</button>
+      <button data-page="jaap" onclick="showPage('jaap')">📿<br>नाम जाप</button>
+      <button data-page="live" onclick="showPage('live')">🔴<br>Live</button>
+      <button id="bottomMoreButton" onclick="toggleMorePages()">☰<br>और</button>`;
+    document.body.appendChild(bottom);
+    const panel=document.createElement("div");
+    panel.id="bottomMorePanel";
+    panel.innerHTML=pages.filter(([id])=>!["home","bhakti","jaap","live"].includes(id)).map(([id,label])=>`<button data-page="${id}" onclick="showPage('${id}')">${label}</button>`).join("");
+    document.body.appendChild(panel);
+  }
+  updateBottomNav();
+}
+function updateBottomNav(){
+  document.querySelectorAll("#mobileBottomNav [data-page],#bottomMorePanel [data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===current));
+  const more=document.getElementById("bottomMoreButton");
+  if(more)more.classList.toggle("active",!["home","bhakti","jaap","live"].includes(current));
+}
+function toggleMorePages(){
+  const panel=$("bottomMorePanel");
+  if(panel)panel.classList.toggle("open");
+}
+function showPage(id){
+  current=id;
+  document.querySelectorAll("main section").forEach(s=>s.classList.toggle("active",s.id===id));
+  document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));
+  updateBottomNav();
+  const panel=$("bottomMorePanel");
+  if(panel)panel.classList.remove("open");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
 function setTheme(name){
   const allowed=["light","dark","radha","krishna","vrindavan","lotus","saffron","forest","royal","sunrise","lavender","royalblue","divine","golden"];
   if(!allowed.includes(name))name="light";
