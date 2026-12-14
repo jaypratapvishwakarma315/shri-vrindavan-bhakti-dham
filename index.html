@@ -1,0 +1,1506 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#9d315f">
+<title>SHRI VRINDAVAN BHAKTI DHAM | Independent Fan Page</title>
+<style>
+:root{--bg:#fff7ed;--paper:#fff;--ink:#382735;--muted:#786875;--pink:#9d315f;--gold:#d6a64b;--line:#f0d9df;--soft:#fff0f4;--header1:#8f2859;--header2:#c46a62}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Noto Sans Devanagari",Arial,sans-serif;transition:.25s}
+body.dark{--bg:#17131a;--paper:#251d29;--ink:#fff1f6;--muted:#c5b4c2;--line:#493447;--soft:#382435}
+
+body[data-theme="radha"]{--bg:#fff0f6;--paper:#fffafd;--ink:#54253e;--muted:#91677c;--pink:#c0447c;--gold:#e6b85c;--line:#f1c9dc;--soft:#ffe2ef;--header1:#b83272;--header2:#e58cae}
+body[data-theme="krishna"]{--bg:#eaf3ff;--paper:#f9fcff;--ink:#17365d;--muted:#587493;--pink:#245da8;--gold:#d8a83d;--line:#c7d9f0;--soft:#dcecff;--header1:#123d79;--header2:#397ac0}
+body[data-theme="vrindavan"]{--bg:#fff0e5;--paper:#fffaf5;--ink:#633c2b;--muted:#96715c;--pink:#b65a38;--gold:#e4b64f;--line:#f0d1b9;--soft:#ffe5d1;--header1:#a94335;--header2:#dc9251}
+body[data-theme="lotus"]{--bg:#f8f8f4;--paper:#fff;--ink:#41433e;--muted:#85877e;--pink:#718b7c;--gold:#c9ae70;--line:#e2e5dc;--soft:#edf2e9;--header1:#788f80;--header2:#c5b991}
+body[data-theme="saffron"]{--bg:#fff4df;--paper:#fffaf0;--ink:#603719;--muted:#98704b;--pink:#c46b16;--gold:#e4b64c;--line:#f0d7a8;--soft:#ffebc6;--header1:#bd5b13;--header2:#e5a13d}
+body[data-theme="forest"]{--bg:#edf4e9;--paper:#fbfff8;--ink:#29432d;--muted:#6d846d;--pink:#39734b;--gold:#c5a44c;--line:#d0e0ca;--soft:#dfeddc;--header1:#24563b;--header2:#71965c}
+body[data-theme="royal"]{--bg:#f7edf0;--paper:#fff9fb;--ink:#482334;--muted:#896477;--pink:#842c4d;--gold:#d8ad54;--line:#e8cbd6;--soft:#f4dce5;--header1:#641d40;--header2:#a94c64}
+body[data-theme="sunrise"]{--bg:#fff1e9;--paper:#fffaf7;--ink:#633b35;--muted:#a07870;--pink:#d47769;--gold:#e8b45c;--line:#f2d4c9;--soft:#ffe4d9;--header1:#d16b62;--header2:#efa96c}
+body[data-theme="lavender"]{--bg:#f3efff;--paper:#fcfaff;--ink:#40345e;--muted:#82769e;--pink:#7861b4;--gold:#d3b66b;--line:#ded5f2;--soft:#e9e1fb;--header1:#66519e;--header2:#a18acb}
+body[data-theme="dark"]{--header1:#34213e;--header2:#68405f}
+header{background:linear-gradient(120deg,var(--header1),var(--header2))}
+
+#loader{position:fixed;inset:0;background:linear-gradient(135deg,#8e2856,#d68b53);color:white;display:grid;place-content:center;text-align:center;z-index:999;font-size:28px;transition:opacity .4s}
+#loader small{font-size:14px}header{background:linear-gradient(120deg,#8f2859,#c46a62);color:white;text-align:center;padding:22px 14px 18px}header h1{font-size:clamp(22px,5vw,34px);margin:0 0 5px}header p{margin:0 0 10px}.tools{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+button,.button{border:0;border-radius:12px;padding:10px 14px;background:var(--pink);color:white;font-weight:650;cursor:pointer;text-decoration:none;display:inline-block}button.secondary,.button.secondary{background:var(--paper);color:var(--pink);border:1px solid var(--line)}button:active{transform:scale(.98)}
+nav{position:sticky;top:0;z-index:50;display:flex;gap:7px;overflow-x:auto;padding:9px;background:var(--paper);border-bottom:1px solid var(--line)}
+nav button{white-space:nowrap;padding:8px 12px;border-radius:20px;background:var(--soft);color:var(--pink);border:1px solid var(--line)}nav button.active{background:var(--pink);color:white}
+main{max-width:1000px;margin:auto;padding:14px}section{display:none;animation:fade .35s ease}section.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.card{background:var(--paper);padding:17px;border:1px solid var(--line);border-radius:18px;margin:13px 0;box-shadow:0 5px 18px #6020440c}.hero{text-align:center;padding:28px 16px;background:linear-gradient(135deg,var(--soft),var(--paper))}
+h2,h3{color:var(--pink);line-height:1.3}h2{margin:5px 0 12px}h3{margin:4px 0 8px}.muted,.small{color:var(--muted)}.small{font-size:13px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{flex:1}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+input,textarea,select{width:100%;padding:11px;border:1px solid var(--line);border-radius:11px;background:var(--paper);color:var(--ink);font:inherit;margin:5px 0 10px}textarea{min-height:100px;resize:vertical}
+.quote{padding:13px;background:var(--soft);border-radius:13px;margin:10px 0}.quote p{margin:0 0 9px}.quote-actions{display:flex;gap:6px;flex-wrap:wrap}.quote-actions button{font-size:13px;padding:7px 10px}
+.big-mala{width:190px;height:190px;border-radius:50%;display:block;margin:16px auto;background:radial-gradient(circle at 35% 30%,#e9a5b9,#9d315f 72%);font-size:27px;box-shadow:0 10px 28px #9d315f44;border:7px solid #f3d7b3}
+.progress{height:12px;background:var(--line);border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--gold))}
+footer{text-align:center;padding:25px;color:var(--muted)}.hidden{display:none!important}.notice{background:#fff5d9;color:#694b14;border:1px solid #efd99b;padding:11px;border-radius:12px;font-size:14px}body.dark .notice{background:#40351e;color:#ffe5a5}
+.flower{position:fixed;top:-25px;z-index:2;pointer-events:none;animation:fall 7s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:.1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+.gallery-groups{display:grid;gap:18px}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
+.gallery-item{overflow:hidden;border:1px solid var(--line);border-radius:14px;background:var(--paper);min-width:0}
+.gallery-item img{display:block;width:100%;height:170px;object-fit:cover;background:var(--soft)}
+.gallery-meta{padding:8px;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.gallery-meta a{color:var(--pink)}
+.gallery-status{font-size:13px;color:var(--muted);padding:8px}
+
+
+/* ===== PREMIUM BHAKTI DHAM DESIGN ===== */
+body{
+  background:
+    radial-gradient(ellipse at 8% 5%,#f8c7df88,transparent 35%),
+    radial-gradient(ellipse at 92% 18%,#d9c8ff88,transparent 36%),
+    linear-gradient(145deg,var(--bg),#fff7f2 55%,var(--soft));
+  background-attachment:fixed;
+}
+header{
+  position:relative;
+  overflow:hidden;
+  padding:38px 16px 30px;
+  background:linear-gradient(125deg,#54206f,#a52d72 48%,#e58b67);
+  box-shadow:0 12px 35px #68204d35;
+}
+header:before,header:after{
+  content:"";
+  position:absolute;
+  width:190px;height:190px;
+  border:1px solid #ffffff35;
+  border-radius:50%;
+  pointer-events:none;
+}
+header:before{top:-100px;left:-55px;box-shadow:0 0 0 22px #ffffff0b,0 0 0 45px #ffffff08}
+header:after{right:-70px;bottom:-130px;box-shadow:0 0 0 25px #ffffff0b,0 0 0 50px #ffffff08}
+header h1{position:relative;text-shadow:0 3px 15px #250b2c88;letter-spacing:.3px}
+header p{position:relative;color:#fff0f8}
+.tools{position:relative}
+nav{
+  background:#fffaf0d9;
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+  box-shadow:0 5px 22px #56204412;
+}
+nav button{
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+nav button:hover{transform:translateY(-2px);box-shadow:0 5px 14px #9d315f25}
+main{max-width:1080px;padding:18px 15px 35px}
+.card{
+  position:relative;
+  overflow:hidden;
+  border:1px solid #ffffffb8;
+  border-radius:23px;
+  background:linear-gradient(145deg,#ffffffd9,#fff9f5c9);
+  backdrop-filter:blur(15px);
+  -webkit-backdrop-filter:blur(15px);
+  box-shadow:0 12px 30px #61264b12,0 2px 7px #61264b09;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 17px 36px #61264b1c;
+}
+.hero{
+  min-height:310px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:42px 22px;
+  border:1px solid #ffffffa8;
+  border-radius:30px;
+  color:white;
+  background:
+    radial-gradient(circle at 85% 15%,#ffffff35,transparent 28%),
+    radial-gradient(circle at 10% 90%,#ffcfdf55,transparent 30%),
+    linear-gradient(130deg,#54206f,#a52d72 52%,#e58b67);
+  box-shadow:0 20px 45px #76265335,inset 0 1px #ffffff55;
+}
+.hero h2,.hero h3{color:white;font-size:clamp(27px,6vw,43px);text-shadow:0 4px 16px #30102e66}
+.hero p{max-width:650px;color:#fff5fb}
+.hero #homeQuote{
+  width:min(100%,650px);
+  padding:12px 18px;
+  margin:8px auto 15px;
+  border:1px solid #ffffff55;
+  border-radius:18px;
+  background:#ffffff20;
+  color:white;
+}
+button,.button{
+  border-radius:15px;
+  background:linear-gradient(120deg,#8d2865,#c34e7e 60%,#df8b62);
+  box-shadow:0 6px 15px #8d286533,inset 0 1px #ffffff55;
+  transition:transform .2s,box-shadow .2s,filter .2s;
+}
+button:hover,.button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 22px #8d286544,inset 0 1px #ffffff66;
+  filter:saturate(1.12);
+}
+button:active,.button:active{transform:scale(.97)}
+button.secondary,.button.secondary{
+  background:linear-gradient(135deg,#fff,#fff0f5);
+  box-shadow:0 4px 12px #8d286514;
+}
+input,textarea,select{
+  border-radius:14px;
+  border-color:#e8ccdc;
+  box-shadow:inset 0 2px 5px #68204408;
+}
+.quote{
+  border:1px solid #ffffffb5;
+  border-radius:17px;
+  background:linear-gradient(135deg,#fff0f6,#fff8ed);
+  box-shadow:0 5px 15px #7e315010;
+}
+.big-mala{
+  box-shadow:0 14px 32px #9d315f55, inset 0 2px #ffffff66;
+}
+.gallery-item{
+  border-radius:18px;
+  box-shadow:0 8px 20px #68204414;
+}
+.gallery-item img{transition:transform .35s}
+.gallery-item:hover img{transform:scale(1.04)}
+footer{
+  margin-top:28px;
+  padding:35px 18px;
+  color:#fff0f7;
+  background:linear-gradient(125deg,#54206f,#a52d72,#df8b62);
+}
+footer .small{color:#ffe7f2}
+body.dark{
+  background:radial-gradient(ellipse at 10% 5%,#54244c55,transparent 38%),linear-gradient(145deg,#17131a,#211827);
+}
+body.dark .card{
+  background:linear-gradient(145deg,#342638ed,#241d2beF);
+  border-color:#ffffff1b;
+}
+body.dark .quote{background:linear-gradient(135deg,#422b40,#302638);border-color:#ffffff18}
+body.dark nav{background:#251d29eF}
+@media(max-width:600px){
+  header{padding:29px 12px 23px}
+  main{padding:12px 10px 25px}
+  .hero{min-height:285px;padding:32px 16px;border-radius:24px}
+  .card{padding:15px;border-radius:19px}
+  .grid{grid-template-columns:1fr}
+  nav{padding:8px}
+}
+
+
+
+/* ===== BHAKTI VRINDAVAN ROYAL BLUE GOLD THEME ===== */
+body {
+  background:
+    radial-gradient(ellipse at top, #174c91 0%, transparent 48%),
+    linear-gradient(145deg, #06152f, #102d59 55%, #07172f);
+  background-attachment: fixed;
+  color: #fff4d2;
+}
+header {
+  background: linear-gradient(120deg, #04132f, #123d78 55%, #07152e);
+  border-bottom: 3px solid #e8bd55;
+  box-shadow: 0 8px 30px #0008;
+}
+header h1 {
+  color: #ffe08a;
+  text-shadow: 0 2px 5px #000, 0 0 18px #e8b84c;
+}
+header p { color: #fff0c4; }
+nav {
+  background: #071a38ed;
+  border-bottom: 2px solid #d9ad48;
+  backdrop-filter: blur(14px);
+}
+nav button {
+  background: linear-gradient(135deg,#173d70,#091a37);
+  color: #ffe6a0;
+  border: 1px solid #d8ad50;
+}
+nav button.active {
+  background: linear-gradient(135deg,#ffe28b,#c58a24);
+  color: #172342;
+}
+.card {
+  background: linear-gradient(145deg,#153d70ed,#081d3bea);
+  border: 1px solid #d9b65f;
+  border-radius: 22px;
+  box-shadow: 0 12px 28px #0006, inset 0 1px #ffffff30;
+  color: #fff4d2;
+}
+h2, h3 { color: #ffdc83; }
+.hero {
+  background:
+    radial-gradient(circle at 50% 0%,#397cc766,transparent 55%),
+    linear-gradient(135deg,#08224c,#15518c 52%,#071a38);
+  border: 2px solid #e8c66b;
+  box-shadow: 0 15px 35px #0008, inset 0 0 25px #e9bd4930;
+}
+.hero h2 {
+  color: #ffe18b;
+  text-shadow: 0 3px 12px #000;
+}
+.hero p { color: #fff5dc; }
+.hero #homeQuote {
+  background: #fff0c91c;
+  border: 1px solid #f4d27c;
+  color: #fff4d2;
+}
+button, .button {
+  background: linear-gradient(120deg,#f3d27b,#b77b20);
+  color: #172544;
+  border: 1px solid #ffe7a0;
+  box-shadow: 0 5px 16px #0005;
+}
+button.secondary, .button.secondary {
+  background: linear-gradient(135deg,#173d70,#071a38);
+  color: #ffe6a0;
+  border: 1px solid #d9b65f;
+}
+input, textarea, select {
+  background: #0b2345;
+  color: #fff4d2;
+  border: 1px solid #d9b65f;
+}
+input::placeholder, textarea::placeholder { color: #c9bb98; }
+.quote {
+  background: #173d70;
+  border: 1px solid #d9b65f;
+  color: #fff4d2;
+}
+.big-mala {
+  border-color: #f2d58b;
+  background: radial-gradient(circle at 35% 30%,#ffe39b,#b77b20 72%);
+}
+footer {
+  background: linear-gradient(120deg,#06152f,#123d78,#06152f);
+  border-top: 2px solid #d9b65f;
+  color: #ffe6a0;
+}
+.muted, .small { color: #d2c7aa; }
+.notice {
+  background: #493b1d;
+  color: #ffe6a0;
+  border-color: #d9b65f;
+}
+@media(max-width:600px) {
+  header { padding: 28px 12px 22px; }
+  main { padding: 12px 10px 28px; }
+  .hero { min-height: 280px; padding: 28px 14px; }
+  .card { border-radius: 18px; }
+}
+
+
+
+/* ===== FULL VRINDAVAN ROYAL DESIGN ===== */
+header {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  text-align: center;
+  padding: 34px 14px 24px;
+  background:
+    radial-gradient(ellipse at 50% 0%, #397fc5 0%, transparent 65%),
+    linear-gradient(120deg,#04132e,#123f78 48%,#06152f);
+  border-bottom: 4px double #f5d47b;
+}
+header::before, header::after {
+  position: absolute;
+  top: 22px;
+  z-index: -1;
+  font-size: clamp(38px,8vw,76px);
+  opacity: .85;
+  filter: drop-shadow(0 4px 8px #0009);
+}
+header::before {
+  content: "🦚🌸";
+  left: 12px;
+}
+header::after {
+  content: "🛕🪷";
+  right: 12px;
+}
+header h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(25px,5vw,43px);
+  letter-spacing: 1px;
+  margin: 12px auto;
+  color: #ffe7a0;
+  text-shadow: 0 3px 5px #000,0 0 18px #e5b84e;
+}
+header #tagline {
+  color: #fff2ce;
+  font-size: 14px;
+}
+header .tools {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 18px;
+}
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: linear-gradient(90deg,#06152fef,#123c70f2,#06152fef);
+  border-bottom: 2px solid #e5c36d;
+  box-shadow: 0 5px 18px #0007;
+}
+nav button {
+  border-radius: 30px;
+  padding: 9px 15px;
+}
+#home .hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 340px;
+  padding: 38px 22px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 15% 50%,#d9a94b35,transparent 38%),
+    radial-gradient(ellipse at 85% 45%,#5796d455,transparent 40%),
+    linear-gradient(120deg,#071a3b,#174c83 50%,#071a38);
+  border: 3px double #f1d17a;
+  border-radius: 26px;
+}
+#home .hero::before {
+  content: "🌸  🦚  🪷";
+  display: block;
+  font-size: clamp(25px,5vw,42px);
+  margin-bottom: 12px;
+  filter: drop-shadow(0 3px 5px #0008);
+}
+#home .hero::after {
+  content: "॥ राधे राधे ॥";
+  display: block;
+  margin-top: 20px;
+  color: #ffe4a0;
+  font-family: Georgia,serif;
+  font-size: 19px;
+  letter-spacing: 2px;
+}
+#home .hero h2 {
+  font-size: clamp(30px,6vw,48px);
+  margin: 8px 0 16px;
+  color: #ffe6a0;
+}
+#home .hero .quote {
+  max-width: 720px;
+  margin: 14px auto;
+  padding: 18px;
+  border: 1px solid #e9c66d;
+  border-radius: 18px;
+  background: #06152f88;
+  color: #fff3d1;
+}
+#home .grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 17px;
+  margin-top: 22px;
+}
+#home .grid .card {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 22px 14px;
+  border: 2px solid #e8c36c;
+  border-radius: 22px;
+  background: linear-gradient(145deg,#174d83,#081a38);
+  transition: transform .2s,box-shadow .2s;
+}
+#home .grid .card:nth-child(2) {
+  background: linear-gradient(145deg,#68421e,#25152d);
+}
+#home .grid .card:nth-child(3) {
+  background: linear-gradient(145deg,#155b50,#092b35);
+}
+#home .grid .card h3 {
+  font-size: 23px;
+  color: #ffe5a0;
+}
+#home .grid .card button {
+  margin-top: 10px;
+}
+#home .grid .card:active {
+  transform: scale(.98);
+}
+#vachan > .card {
+  color: #49351d;
+  background:
+    radial-gradient(ellipse at top,#fff9e9,transparent 70%),
+    linear-gradient(145deg,#fff4d8,#e9d2a0);
+  border: 3px double #b78b3c;
+  box-shadow: 0 12px 28px #0005,inset 0 0 25px #c69c4b33;
+}
+#vachan > .card h2,
+#vachan > .card h3 {
+  color: #70451b;
+}
+#vachan > .card .muted {
+  color: #705c40;
+}
+#vachan input {
+  background: #fffdf5;
+  color: #49351d;
+  border: 1px solid #b78b3c;
+}
+footer {
+  background: linear-gradient(120deg,#04132f,#174477,#04132f);
+  border-top: 3px double #e8c36c;
+  color: #ffedc0;
+}
+@media(max-width:650px) {
+  header { padding: 24px 10px 20px; }
+  header::before, header::after {
+    top: 8px;
+    font-size: 29px;
+    opacity: .65;
+  }
+  header h1 { max-width: 85%; font-size: 25px; }
+  header .tools { gap: 7px; }
+  #home .grid { grid-template-columns: 1fr; }
+  #home .grid .card { min-height: 145px; }
+  #home .hero { padding: 27px 13px; }
+  nav { gap: 6px; }
+}
+
+
+/* ===== ROYAL VRINDAVAN HOME SHOWCASE ===== */
+.vrindavan-showcase{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:12px;align-items:stretch;padding:14px;margin:12px 0 18px;border:2px solid #d9b65f;border-radius:22px;background:linear-gradient(135deg,#06152f,#17477c,#071a38);box-shadow:0 12px 30px #0005}
+.showcase-photo{position:relative;min-width:0;overflow:hidden;border:2px solid #e7c66c;border-radius:15px;min-height:220px}
+.showcase-photo img{width:100%;height:100%;min-height:220px;object-fit:cover;display:block}
+.showcase-photo span{position:absolute;bottom:0;left:0;right:0;padding:8px 4px;text-align:center;background:#071a38df;color:#ffe6a0;font-weight:700}
+.showcase-center{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff0bd;padding:12px}
+.showcase-center h2{color:#ffe18b;font-size:clamp(22px,4vw,34px)}
+.showcase-center p{color:#fff4d2}
+.showcase-gold{color:#ffe18b;border-top:1px solid #d9b65f;padding-top:10px;font-weight:800}
+.showcase-vachan{display:flex;gap:14px;align-items:center;padding:12px 16px;border:2px solid #d9b65f;border-radius:18px;background:linear-gradient(110deg,#fff4d5,#f2dfad);color:#573c19;margin:12px 0}
+.showcase-vachan img{width:105px;height:105px;object-fit:cover;border-radius:12px;border:2px solid #bd9138}
+.showcase-vachan p{font-weight:800;margin:0}
+@media(max-width:600px){.vrindavan-showcase{grid-template-columns:1fr 1fr}.showcase-center{grid-column:1/-1;grid-row:1}.showcase-photo{min-height:165px}.showcase-photo img{min-height:165px}.showcase-vachan img{width:85px;height:85px}}
+\n
+
+/* ===== ROYAL BARSANA PHOTO GALLERY ===== */
+#barsana-gallery{margin:20px 0;padding:16px;border:2px solid #d9b65f;border-radius:22px;background:linear-gradient(135deg,#fff0f5,#fff8e8);box-shadow:0 10px 25px #56361222}
+#barsana-gallery h2{text-align:center;color:#8e285c}
+.barsana-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.barsana-photo{overflow:hidden;border:3px solid #d9b65f;border-radius:17px;background:#fff;box-shadow:0 6px 18px #56361222}
+.barsana-photo img{width:100%;height:250px;object-fit:cover;display:block}
+.barsana-photo p{text-align:center;margin:0;padding:10px 5px;color:#713653;font-weight:800}
+@media(max-width:600px){.barsana-photos{grid-template-columns:1fr}.barsana-photo img{height:230px}}
+
+/* ===== ROYAL HOME DEVOTIONAL CARDS ===== */
+#home > .grid > .card {
+  background: linear-gradient(145deg,#071a38,#123d70);
+  color: #fff3d0;
+  border: 2px solid #d9b65f;
+  border-radius: 20px;
+  padding: 22px 16px;
+  box-shadow: 0 8px 22px #06152f55;
+  text-align: center;
+  transition: transform .2s, box-shadow .2s;
+}
+#home > .grid > .card h3 {
+  color: #ffe18b;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+#home > .grid > .card p {
+  color: #fff0c9;
+  line-height: 1.7;
+}
+#home > .grid > .card button {
+  background: linear-gradient(135deg,#f8df91,#c49335);
+  color: #172746;
+  border: 1px solid #ffe9a8;
+  border-radius: 30px;
+  font-weight: 800;
+  padding: 11px 20px;
+  box-shadow: 0 4px 12px #0004;
+}
+@media(max-width:600px) {
+  #home > .grid > .card { padding: 17px 10px; }
+  #home > .grid > .card h3 { font-size: 18px; }
+}
+
+
+/* ===== ROYAL VACHAN SECTION ===== */
+#vachan > .card {
+  background: linear-gradient(145deg,#071a38,#123d70);
+  color: #fff2d0;
+  border: 2px solid #d9b65f;
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 10px 28px #06152f55;
+}
+#vachan h2, #vachan h3 {
+  color: #ffe18b;
+  text-align: center;
+}
+#vachan .muted {
+  color: #f2dfad;
+}
+#vachan #quoteSearch {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 2px solid #d9b65f;
+  border-radius: 14px;
+  background: #fff8e8;
+  color: #172746;
+  font-size: 16px;
+  margin: 12px 0;
+}
+#vachan #quotes, #vachan #favoriteQuotes {
+  color: #fff2d0;
+}
+#vachan #quotes > *, #vachan #favoriteQuotes > * {
+  border-radius: 14px;
+}
+@media(max-width:600px) {
+  #vachan > .card { padding: 15px; }
+}
+
+
+/* ===== THREE NEW DIVINE THEMES ===== */
+body[data-theme="royalblue"]{
+ --bg:#071a38;--paper:#102b50;--ink:#fff2d0;--muted:#dfd0a8;
+ --pink:#ffe18b;--gold:#d9b65f;--line:#b99143;--soft:#183b65;
+ --header1:#06152f;--header2:#17477c;
+}
+body[data-theme="divine"]{
+ --bg:#fff0f6;--paper:#fffafd;--ink:#54253e;--muted:#91677c;
+ --pink:#b83272;--gold:#e6b85c;--line:#e9b8d0;--soft:#ffe2ef;
+ --header1:#8e285c;--header2:#e58cae;
+}
+body[data-theme="golden"]{
+ --bg:#fff4d9;--paper:#fffaf0;--ink:#563a18;--muted:#8c7045;
+ --pink:#a86d20;--gold:#d9a83e;--line:#d9b65f;--soft:#f8e8bd;
+ --header1:#563612;--header2:#b17b28;
+}
+
+/* ===== DECORATIVE BACKGROUNDS ===== */
+body[data-theme="royalblue"],
+body[data-theme="divine"],
+body[data-theme="golden"]{
+ background-image:
+ radial-gradient(circle at 12% 15%,#d9b65f24 0 2px,transparent 3px),
+ radial-gradient(circle at 85% 35%,#e6b85c20 0 3px,transparent 4px),
+ radial-gradient(ellipse at top,#ffffff18,transparent 65%);
+ background-attachment:fixed;
+}
+body[data-theme="royalblue"] .card,
+body[data-theme="divine"] .card,
+body[data-theme="golden"] .card{
+ border:1px solid var(--gold);
+ box-shadow:0 8px 24px #36220d18;
+ border-radius:20px;
+}
+
+/* ===== ROYAL DIGITAL JAAP ===== */
+#jaap > .card{
+ background:linear-gradient(145deg,#071a38,#123d70);
+ color:#fff2d0;
+ border:2px solid #d9b65f;
+ border-radius:22px;
+ box-shadow:0 10px 26px #06152f44;
+ padding:20px;
+}
+#jaap h2,#jaap h3{color:#ffe18b}
+#jaap .big-mala{
+ border:7px solid #f4d98e;
+ color:#172746;
+ background:radial-gradient(circle at 35% 28%,#fff4bd,#e4b64f 58%,#a86d20);
+ box-shadow:0 0 0 5px #d9b65f44,0 12px 30px #0006,inset 0 3px 8px #fff9;
+ font-weight:900;
+}
+#jaap .progress{
+ height:15px;
+ background:#263e5c;
+ border:1px solid #d9b65f;
+}
+#jaap .progress span{
+ background:linear-gradient(90deg,#ffe9a1,#d9a83e,#fff0b8);
+}
+#jaap .quote{
+ background:#17395f;
+ color:#fff0c9;
+ border:1px solid #d9b65f;
+ border-radius:13px;
+}
+#jaap button:not(.big-mala){
+ border:1px solid #ffe6a0;
+}
+@media(max-width:600px){
+ #jaap > .card{padding:15px}
+ #jaap .big-mala{width:175px;height:175px}
+}
+
+
+/* ===== ROYAL IMAGE-INSPIRED FINAL OVERRIDES ===== */
+body {
+  background:
+    radial-gradient(ellipse at 50% 0%,#245a91 0%,transparent 48%),
+    linear-gradient(145deg,#06152f,#102d59 55%,#07172f);
+  background-attachment:fixed;
+  color:#fff2d0;
+}
+header {
+  padding:30px 14px 23px;
+  background:
+    radial-gradient(ellipse at 50% 0%,#397fc5 0%,transparent 65%),
+    linear-gradient(120deg,#04132e,#123f78 48%,#06152f);
+  border-bottom:4px double #f5d47b;
+  box-shadow:0 10px 30px #0008;
+}
+header h1 {
+  color:#ffe7a0;
+  font-family:Georgia,serif;
+  font-size:clamp(25px,5vw,43px);
+  text-shadow:0 3px 5px #000,0 0 18px #e5b84e;
+}
+header #tagline {color:#fff2ce}
+header .tools {margin-top:14px}
+header .tools select,
+header .tools button {
+  border:2px solid #e8c36c;
+  border-radius:30px;
+}
+nav {
+  background:linear-gradient(90deg,#06152f,#123c70,#06152f);
+  border-bottom:3px solid #e5c36d;
+  box-shadow:0 5px 18px #0007;
+}
+nav button {
+  border:1px solid #e5c36d;
+  border-radius:30px;
+  background:linear-gradient(135deg,#173d70,#091a37);
+  color:#ffe6a0;
+}
+nav button.active {
+  background:linear-gradient(135deg,#ffe28b,#c58a24);
+  color:#172342;
+}
+main {max-width:1180px}
+#home .vrindavan-showcase {
+  grid-template-columns:1fr 1.15fr 1fr;
+  padding:12px;
+  border:3px double #f5d47b;
+  border-radius:25px;
+  background:linear-gradient(135deg,#06152f,#17477c,#071a38);
+  box-shadow:0 12px 30px #0008;
+}
+#home .showcase-photo {
+  min-height:250px;
+  border:3px solid #e7c66c;
+  border-radius:18px;
+}
+#home .showcase-photo img {
+  min-height:250px;
+  object-fit:cover;
+}
+#home .showcase-center h2 {
+  color:#ffe18b;
+  font-size:clamp(25px,4vw,38px);
+}
+#home .showcase-center p {color:#fff4d2}
+#home > .hero {
+  min-height:320px;
+  border:3px double #f1d17a;
+  border-radius:28px;
+  background:
+    radial-gradient(ellipse at 15% 50%,#d9a94b35,transparent 38%),
+    radial-gradient(ellipse at 85% 45%,#5796d455,transparent 40%),
+    linear-gradient(120deg,#071a3b,#174c83 50%,#071a38);
+  color:#fff4d2;
+}
+#home > .hero h2 {color:#ffe6a0}
+#home > .hero p {color:#fff5dc}
+#home > .hero #homeQuote {
+  background:#fff0c91c;
+  border:1px solid #f4d27c;
+  color:#fff4d2;
+}
+#home > .hero #homeDailyThought {
+  background:#fff0c91c;
+  border:1px solid #f4d27c;
+  color:#fff4d2;
+  border-radius:16px;
+  padding:14px;
+}
+#home > .grid {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+}
+#home > .grid > .card {
+  min-height:190px;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  border:3px double #e8c36c;
+  border-radius:23px;
+  color:#492b36;
+  background:linear-gradient(145deg,#fff0f5,#f5cbd9);
+}
+#home > .grid > .card:nth-child(2) {
+  background:linear-gradient(145deg,#fff9df,#ead59c);
+  color:#49351d;
+}
+#home > .grid > .card:nth-child(3) {
+  background:linear-gradient(145deg,#e4ffe9,#a9e7c0);
+  color:#17452d;
+}
+#home > .grid > .card h3 {
+  color:#85284f;
+  font-size:22px;
+}
+#home > .grid > .card p {color:#493b39}
+#home > .grid > .card button {
+  border:2px solid #f5d47b;
+  border-radius:30px;
+  background:linear-gradient(135deg,#8e174b,#c52e70);
+  color:white;
+}
+#home > .grid > .card:nth-child(2) button {
+  background:linear-gradient(135deg,#17477c,#09234a);
+}
+#home > .grid > .card:nth-child(3) button {
+  background:linear-gradient(135deg,#08794b,#075a39);
+}
+#barsana-gallery {
+  border:3px double #d9b65f;
+  border-radius:24px;
+  background:linear-gradient(135deg,#fff0f5,#fff8e8);
+}
+#barsana-gallery h2 {color:#8e285c}
+.barsana-photo {
+  border:3px solid #d9b65f;
+  border-radius:19px;
+}
+#vachan > .card {
+  background:
+    radial-gradient(ellipse at top,#fff9e9,transparent 70%),
+    linear-gradient(145deg,#fff4d8,#e9d2a0);
+  color:#49351d;
+  border:3px double #b78b3c;
+  box-shadow:0 12px 28px #0004,inset 0 0 25px #c69c4b33;
+}
+#vachan h2,#vachan h3 {color:#70451b}
+#vachan .muted {color:#705c40}
+#vachan .quote {
+  background:linear-gradient(135deg,#fff9e9,#f1dfb8);
+  color:#49351d;
+  border:1px solid #c39a50;
+}
+#vachan input {
+  background:#fffdf5;
+  color:#49351d;
+  border:1px solid #b78b3c;
+}
+@media(max-width:650px) {
+  #home > .grid {grid-template-columns:1fr}
+  #home .vrindavan-showcase {grid-template-columns:1fr 1fr}
+  #home .showcase-center {grid-column:1/-1;grid-row:1}
+  #home .showcase-photo,#home .showcase-photo img {min-height:165px}
+  header {padding:28px 10px 20px}
+  header h1 {font-size:25px}
+}
+
+
+/* ===== ROYAL HERO BANNER ENHANCEMENT ===== */
+#home .vrindavan-showcase {
+  grid-template-columns: 1fr 1.25fr 1fr;
+  gap: 16px;
+  padding: 18px;
+  min-height: 340px;
+  border: 4px double #f5d47b;
+  border-radius: 28px;
+  background: radial-gradient(circle at center,#24558a,#07152f 75%);
+  box-shadow: 0 14px 35px #0009, inset 0 0 22px #d9b65f33;
+}
+#home .showcase-photo {
+  min-height: 300px;
+  border: 3px solid #f5d47b;
+  border-radius: 20px;
+  box-shadow: 0 5px 18px #0008;
+}
+#home .showcase-photo img {
+  min-height: 300px;
+  object-fit: cover;
+}
+#home .showcase-photo span {
+  padding: 11px 5px;
+  background: linear-gradient(90deg,#07152fee,#8b6828ee,#07152fee);
+  color: #ffe7a0;
+  font-size: 15px;
+}
+#home .showcase-center {
+  padding: 18px 10px;
+  border: 1px solid #d9b65f88;
+  border-radius: 20px;
+  background: linear-gradient(145deg,#ffffff12,#d9b65f18);
+  text-shadow: 0 2px 8px #0008;
+}
+#home .showcase-center h2 {
+  font-size: clamp(28px,4.5vw,44px);
+  color: #ffe18b;
+  text-shadow: 0 0 14px #d9b65f88;
+  margin: 12px 0;
+}
+#home .showcase-center p {
+  font-size: 16px;
+  line-height: 1.7;
+}
+#home .showcase-gold {
+  color: #ffe18b;
+  font-size: 18px;
+  border-top: 2px solid #d9b65f;
+  padding-top: 12px;
+}
+@media(max-width:650px) {
+  #home .vrindavan-showcase {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 12px;
+    min-height: auto;
+  }
+  #home .showcase-center {
+    grid-column: 1/-1;
+    grid-row: 1;
+  }
+  #home .showcase-photo,
+  #home .showcase-photo img {
+    min-height: 190px;
+  }
+}
+
+
+/* ===== ROYAL BLUE GOLD AUDIO DESIGN ===== */
+.audio-grid {
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+.audio-card {
+  background: linear-gradient(145deg, #102e59, #071a36) !important;
+  border: 1px solid #e8bd55 !important;
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 8px 24px #0005, inset 0 1px 10px #ffe28b12;
+  transition: transform .25s, box-shadow .25s;
+}
+.audio-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px #e8bd5530;
+}
+.audio-card h3 {
+  color: #ffe28b !important;
+  min-height: 42px;
+}
+.audio-card audio {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 12px;
+  border-radius: 12px;
+}
+body.dark .audio-card {
+  background: linear-gradient(145deg, #192d4c, #101b32) !important;
+}
+@media(max-width:600px) {
+  .audio-grid { grid-template-columns: 1fr; }
+}
+
+</style>
+</head>
+<body>
+<div id="loader">🌸 राधे राधे 🌸<small>भक्ति धाम खुल रहा है...</small></div>
+<header><h1>🌸 SHRI VRINDAVAN BHAKTI DHAM 🌸</h1><p id="tagline">भक्ति, नाम-जाप और सद्विचार का एक विनम्र फैन पेज</p><div class="tools"><select id="themePicker" aria-label="वेबसाइट की थीम बदलें" onchange="setTheme(this.value)" style="width:auto;max-width:190px;margin:0">
+<option value="light">🌸 Light</option>
+<option value="dark">🌙 Dark Premium</option>
+<option value="radha">🌺 राधा रानी</option>
+<option value="krishna">🦚 श्रीकृष्ण</option>
+<option value="vrindavan">🛕 वृंदावन</option>
+<option value="lotus">🤍 White Lotus</option>
+<option value="saffron">🪔 भगवा</option>
+<option value="forest">🌿 वृंदावन वन</option>
+<option value="royal">👑 Royal</option>
+<option value="sunrise">🌅 Sunrise</option>
+<option value="lavender">🪷 Lavender</option>
+<option value="royalblue">💎 Royal Blue-Gold</option>
+<option value="divine">🌸 Radha-Krishna Divine</option>
+<option value="golden">🛕 Golden Vrindavan</option>
+</select><button class="secondary" onclick="toggleLanguage()">हिंदी / English</button><button class="secondary" onclick="sharePage()">↗ शेयर करें</button></div></header>
+<nav id="nav"></nav>
+<main>
+<section id="home" class="active">
+<div class="vrindavan-showcase">
+  <div class="showcase-photo"><img src="images/radha-krishna/Banke_Bihari_Mandir_Vrindavan_-_Phool_Bangla_Darshan.jpg.jpg" alt="वृंदावन मंदिर"><span>🛕 वृंदावन धाम</span></div>
+  <div class="showcase-center"><div>🌸 राधे राधे 🌸</div><h2>श्री वृंदावन धाम</h2><p>प्रेम • सेवा • भक्ति • नाम-स्मरण</p><div class="showcase-gold">🙏 जय श्री राधे 🙏</div></div>
+  <div class="showcase-photo"><img src="images/premanand-maharaj/maharaj-radha-krishna.jpg" alt="महाराज जी के साथ राधा-कृष्ण"><span>🌺 दिव्य दर्शन</span></div>
+</div>
+
+<div id="barsana-gallery">
+  <h2>🌸 श्रीजी बरसाना धाम के दिव्य दर्शन 🌸</h2>
+  <div class="barsana-photos">
+    <div class="barsana-photo">
+      <img src="images/barsana/radha-rani-inside.jpg" alt="श्री राधा रानी मंदिर का अंदरूनी दृश्य" loading="lazy">
+      <p>🌺 श्री राधा रानी के दिव्य दर्शन</p>
+    </div>
+    <div class="barsana-photo">
+      <img src="images/barsana/ladli-ji-outside.jpg" alt="बरसाना लाड़ली जी मंदिर का बाहरी दृश्य" loading="lazy">
+      <p>👑 श्री लाड़ली जी मंदिर, बरसाना</p>
+    </div>
+  </div>
+</div>
+
+<div class="showcase-vachan"><img src="images/premanand-maharaj/maharaj-vachan.jpg" alt="प्रेमानंद जी महाराज के वचन"><p>🌼 संत-वचन और भक्ति की प्रेरणा 🌼</p></div>
+<div class="card hero"><h2>राधे राधे ❤️</h2><p>प्रेम, सेवा, नाम-स्मरण और सदाचार की ओर एक छोटा-सा प्रयास।</p><p><b>आज का संदेश</b></p><div id="homeQuote"></div>
+<p><b>🌅 आज का विचार</b></p>
+<div id="homeDailyThought" class="quote"></div>
+<div class="row">
+<button onclick="speakHomeThought()">🔊 विचार सुनें</button>
+<button class="secondary" onclick="shareHomeThought()">📤 विचार शेयर करें</button>
+<button class="secondary" onclick="nextHomeThought()">🔄 अगला विचार</button>
+<button class="secondary" onclick="copyHomeThought()">📋 विचार कॉपी करें</button>
+</div>
+<button onclick="showPage('vachan')">🌺 अनमोल वचन देखें</button></div>
+<div class="grid"><div class="card"><h3>📿 नाम जाप</h3><p>अपनी गति से नाम-स्मरण करें।</p><button onclick="showPage('jaap')">जाप शुरू करें</button></div><div class="card"><h3>📖 भक्ति ज्ञान</h3><p>गीता, आरती और भक्ति-संसाधन।</p><button onclick="showPage('bhakti')">देखें</button></div><div class="card"><h3>🪷 भक्तों का परिवार</h3><p>अपना अनुभव निजी रूप से लिखें।</p><button onclick="showPage('parivar')">अनुभव भेजें</button></div></div></section>
+
+<section id="vachan"><div class="card"><h2>🌺 अनमोल वचन संसार</h2><p class="muted">ये सामान्य भक्ति-प्रेरक विचार हैं; इन्हें महाराज जी के प्रमाणित उद्धरण न समझें।</p><input id="quoteSearch" placeholder="वचन खोजें — जैसे प्रेम, नाम, टेंशन" oninput="renderQuotes()"><div id="quotes"></div>
+<h3>❤️ मेरे पसंदीदा वचन</h3>
+<div id="favoriteQuotes"></div>
+</div></section>
+
+<section id="jaap"><div class="card center"><h2>📿 108 डिजिटल माला</h2><p>नाम-स्मरण श्रद्धा और अपनी सहज गति से करें।</p><button class="big-mala" id="mala" onclick="countJaap()">राधे<br>राधे<br><span id="count">0</span> / 108</button><p id="malaMessage">एक बार दबाने पर गिनती एक बढ़ेगी।</p><button class="secondary" onclick="resetMala()">इस माला को रीसेट करें</button></div><div class="card"><h3>आज का जाप लक्ष्य</h3><select id="goal" onchange="saveGoal()"><option value="108">108</option><option value="501">501</option><option value="1008">1008</option></select><div class="progress"><span id="goalProgress"></span></div><p id="goalText" class="small"></p><button onclick="takeVow()">आज का संकल्प लें</button><p id="vowText"></p></div><div class="card"><h3>जाप इतिहास</h3><div id="history"></div>
+<h3>📊 विस्तृत जाप रिपोर्ट</h3>
+<div id="jaapReport" class="grid">
+  <div class="quote">आज का जाप: <b id="reportToday">0</b></div>
+  <div class="quote">कुल जाप: <b id="reportTotal">0</b></div>
+  <div class="quote">जाप किए दिन: <b id="reportDays">0</b></div>
+  <div class="quote">एक दिन का सर्वाधिक जाप: <b id="reportBest">0</b></div>
+</div><button class="secondary" onclick="setReminder()">सुबह 6 और रात 9 बजे रिमाइंडर अनुमति</button><p class="small">ब्राउज़र नोटिफिकेशन तभी दिख सकता है जब साइट/ब्राउज़र को अनुमति और उपयुक्त समर्थन मिले। बंद ब्राउज़र में निश्चित समय पर नोटिफिकेशन की गारंटी नहीं है।</p></div></section>
+
+<section id="bhakti"><div class="card"><h2>📖 भक्ति संसार</h2><h3>आज का गीता विचार</h3><p><b>कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।</b></p><p>अर्थ: तुम्हारा अधिकार कर्म करने में है, उसके फल पर नहीं। (भगवद्गीता 2.47 का सरल भावार्थ)</p></div><div class="grid"><div class="card"><h3>🪔 आरती संग्रह</h3><p>राधा-कृष्ण, श्रीकृष्ण और हनुमान जी की आरती के लिए खोजें।</p><a class="button" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Radha+Krishna+aarti">आरती सुनें</a></div><div class="card"><h3>🎶 भजन</h3><p>राधे राधे और श्रीकृष्ण भजन।</p><a class="button" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Radhe+Radhe+bhajan">भजन खोजें</a></div><div class="card"><h3>कीर्तन सूची</h3><p>सुबह: नाम-संकीर्तन। शाम: हरिनाम और शांत भजन।</p><a class="button" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Hare+Krishna+kirtan">कीर्तन सुनें</a></div><div class="card"><h3>ज्ञान वीडियो</h3><p>प्रेमानंद जी महाराज के सार्वजनिक प्रवचन खोजें।</p><a class="button" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Premanand+Ji+Maharaj+official+pravachan">वीडियो खोजें</a></div><div class="card"><h3>YouTube Shorts</h3><p>दिए गए हैंडल पर जाएँ।</p><a class="button" target="_blank" rel="noopener" href="https://www.youtube.com/@Bhakti_Marg__Fan01"> @Bhakti_Marg__Fan01 </a></div></div></section>
+
+<section id="suvidha"><div class="card"><h2>🪷 भक्तों की सुविधाएँ</h2><h3>निजी भक्ति डायरी</h3><p class="small">डायरी इसी ब्राउज़र के इस डिवाइस में सेव होती है; वेबसाइट के मालिक या अन्य डिवाइस पर अपने-आप नहीं पहुँचती। साझा डिवाइस पर निजी बातें न लिखें।</p><textarea id="diary" placeholder="आज मन में क्या है?"></textarea><button onclick="saveDiary()">डायरी सेव करें</button><button class="secondary" onclick="downloadDiary()">डायरी डाउनलोड</button><p id="diaryStatus" class="small"></p></div><div class="grid"><div class="card"><h3>आज का दैनिक संदेश</h3><p id="dailyMessage"></p>
+<button class="secondary" onclick="saveDailyFavorite()">❤️ आज का संदेश सेव करें</button>
+<p id="dailyFavoriteStatus" class="small"></p>
+<h3>❤️ मेरे सेव किए दैनिक संदेश</h3>
+<div id="dailyFavorites"></div>
+<p class="small">संदेश इसी ब्राउज़र और डिवाइस में सेव रहेंगे।</p>
+<p class="small">संदेश तारीख के अनुसार बदलता है; 9 बजे पुश नोटिफिकेशन की गारंटी नहीं।</p></div><div class="card"><h3>आज की तारीख</h3><p id="todayDate"></p><p class="small">यह डिवाइस की सामान्य तारीख है, प्रमाणित हिंदू पंचांग नहीं।</p></div><div class="card"><h3>पंचांग जानकारी</h3><p>शुभ मुहूर्त और राहुकाल स्थान व तारीख के अनुसार बदलते हैं। सटीक जानकारी के लिए स्थानीय पंचांग देखें।</p><a class="button" target="_blank" rel="noopener" href="https://www.drikpanchang.com/">पंचांग देखें</a></div><div class="card"><h3>त्योहार</h3><p>एकादशी • जन्माष्टमी • राधाष्टमी • होली • दीपावली</p><p class="small">तिथियाँ हर वर्ष बदलती हैं; तारीख स्थानीय पंचांग से जाँचें।</p></div><div class="card"><h3>आज का अच्छा संकल्प</h3><p id="dailyVow"></p><button onclick="saveDailyVow()">आज यह संकल्प अपनाएँ</button><p id="vowStatus" class="small"></p></div></div></section>
+
+<section id="parivar"><div class="card"><h2>👨‍👩‍👧‍👦 भक्तों का परिवार</h2><p>अपना अनुभव लिखें। यह फॉर्म अभी केवल इसी डिवाइस में सेव होगा; वेबसाइट पर सार्वजनिक रूप से प्रकाशित नहीं होगा।</p><input id="storyName" placeholder="नाम (वैकल्पिक)"><textarea id="storyText" placeholder="अपना भक्ति अनुभव लिखें"></textarea><button onclick="saveStory()">अनुभव इस डिवाइस में सेव करें</button><p id="storyStatus" class="small"></p><div class="notice">किसी दूसरे व्यक्ति की निजी जानकारी या बिना अनुमति उसकी कहानी साझा न करें। सार्वजनिक प्रकाशन के लिए अलग सुरक्षित सर्वर और स्पष्ट सहमति चाहिए।</div></div></section>
+
+<section id="live"><div class="card"><h2>🔴 Live Darshan / Satsang</h2><p>यहाँ सार्वजनिक वीडियो खोजने के लिंक हैं। लाइव प्रसारण उपलब्ध होना चैनल पर निर्भर है।</p><div class="row"><a class="button" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Premanand+Ji+Maharaj+live+satsang">आज का सत्संग खोजें</a><a class="button secondary" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Vrindavan+live+darshan">वृंदावन दर्शन खोजें</a></div></div></section>
+
+<section id="qa"><div class="card"><h2>❓ प्रश्न-उत्तर</h2><p>सामान्य भक्ति-आधारित सुझाव चुनें। ये महाराज जी के आधिकारिक उत्तर नहीं हैं।</p><select id="question" onchange="answerQuestion()"><option value="">एक प्रश्न चुनें</option><option value="मन शांत कैसे करें?">मन शांत कैसे करें?</option><option value="नियमित नाम-जाप कैसे शुरू करें?">नियमित नाम-जाप कैसे शुरू करें?</option><option value="क्रोध आने पर क्या करें?">क्रोध आने पर क्या करें?</option><option value="सेवा कैसे करें?">सेवा कैसे करें?</option></select><div id="answer" class="quote">प्रश्न चुनने पर उत्तर दिखाई देगा।</div><textarea id="askText" placeholder="अपना प्रश्न निजी नोट के रूप में लिखें"></textarea><button onclick="saveQuestion()">प्रश्न इस डिवाइस में सेव करें</button><p id="questionStatus" class="small"></p></div></section>
+
+<section id="vrat"><div class="card"><h2>🌙 व्रत / एकादशी</h2><p>एकादशी की तिथि हर चंद्र मास और स्थान के अनुसार निर्धारित होती है।</p><p>तिथि और पारण का समय स्थानीय पंचांग से सत्यापित करें। स्वास्थ्य, आयु या पारिवारिक परिस्थिति के अनुसार व्रत का निर्णय परिवार/विश्वसनीय मार्गदर्शक से चर्चा करके लें।</p><a class="button" target="_blank" rel="noopener" href="https://www.drikpanchang.com/vrats/ekadashi/ekadashi-dates.html">एकादशी तिथियाँ देखें</a><button class="secondary" onclick="setReminder()">नोटिफिकेशन अनुमति</button><p class="small">यह पेज अपने-आप एकादशी से एक दिन पहले संदेश नहीं भेज सकता।</p></div></section>
+
+<section id="radio">
+<div class="card hero">
+<h2>🎵 भक्ति संगीत संसार 🌸</h2>
+<p>राधे राधे! भजन, कीर्तन और सत्संग के मधुर संग्रह का आनंद लें।</p>
+<p class="small">नीचे किसी संग्रह पर टैप करने से YouTube खुलेगा।</p>
+</div>
+<div class="grid">
+<div class="card"><h3>🌺 राधा-कृष्ण भजन</h3><p>राधा नाम और कृष्ण भक्ति के मधुर भजन।</p><a class="button" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Radha+Krishna+bhajan+playlist">भजन सुनें ▶</a></div>
+<div class="card"><h3>🙏 प्रेमानंद जी सत्संग</h3><p>प्रेम, भक्ति और जीवन मार्गदर्शन के सत्संग।</p><a class="button" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Premanand+Ji+Maharaj+satsang">सत्संग देखें ▶</a></div>
+<div class="card"><h3>🦚 वृंदावन कीर्तन</h3><p>वृंदावन के भक्ति कीर्तन और संकीर्तन।</p><a class="button" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Vrindavan+Kirtan">कीर्तन सुनें ▶</a></div>
+<div class="card"><h3>🎶 कृष्ण बाँसुरी संगीत</h3><p>श्रीकृष्ण बाँसुरी की मधुर धुनें।</p><a class="button" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Krishna+Flute+Music">बाँसुरी सुनें ▶</a></div>
+</div>
+
+<!-- RADHA KRISHNA AUDIO COLLECTION -->
+<div class="grid audio-grid">
+<div class="card audio-card"><h3>📿 श्री राधा नाम जाप</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/radha-jaap.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+<div class="card audio-card"><h3>🌸 राधे राधे जाप</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/radhe-radhe.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+<div class="card audio-card"><h3>🙏 राधा राधा जाप</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/radha-radha-jaap-2.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+<div class="card audio-card"><h3>🌺 राधा गोरी गोरी</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/radha-gori-gori.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+<div class="card audio-card"><h3>💗 मैं राधा नाम ले लेकर</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/me-radha-naam-lekar.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+<div class="card audio-card"><h3>🔔 राधे राधे संदेश धुन</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/radhe-radhe-message-tone.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+<div class="card audio-card"><h3>🦚 कृष्ण भक्ति संगीत</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/krishna-trance.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+<div class="card audio-card"><h3>🙏 हरे कृष्ण धुन</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/hare-krishna-ringtone.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+<div class="card audio-card"><h3>🌼 ॐ कृष्णाय वासुदेवाय</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/om-krishnaya.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+<div class="card audio-card"><h3>📿 राधा सहस्रनाम</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/radha-sahastra-naam.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+<div class="card audio-card"><h3>🙏 कृष्णाय वासुदेवाय हरये</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/krishnaya-vasudevaya.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+<div class="card audio-card"><h3>🎵 हरे कृष्ण छोटी धुन</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/hare-krishna-sms-tone.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+<div class="card audio-card"><h3>🌷 ब्रज रस</h3><audio controls preload="metadata" style="width:100%;max-width:100%"><source src="audio/braj-ras.mp3" type="audio/mpeg">आपका ब्राउज़र ऑडियो सपोर्ट नहीं करता।</audio></div>
+</div></section>
+
+<section id="wall"><div class="card"><h2>🖼️ Wallpaper / Status</h2><p>अपना वचन वाला स्टेटस कार्ड बनाएँ और डाउनलोड करें।</p><textarea id="wallText">राधे राधे ❤️\nप्रेम और भक्ति से जीवन सुंदर बनता है।</textarea><button onclick="makeWallpaper()">वॉलपेपर बनाएँ</button>
+<h3>🌸 तैयार भक्ति वॉलपेपर</h3>
+<p class="small">किसी वॉलपेपर पर टैप करके मोबाइल के लिए PNG डाउनलोड करें।</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px">
+<button onclick="downloadDevotionalWallpaper(0)">🌸 राधे राधे</button>
+<button onclick="downloadDevotionalWallpaper(1)">🦚 श्रीकृष्ण</button>
+<button onclick="downloadDevotionalWallpaper(2)">🌺 राधा रानी</button>
+<button onclick="downloadDevotionalWallpaper(3)">🛕 वृंदावन</button>
+<button onclick="downloadDevotionalWallpaper(4)">📿 नाम-स्मरण</button>
+<button onclick="downloadDevotionalWallpaper(5)">❤️ प्रेम और भक्ति</button>
+</div>
+<div id="wallPreview"></div></div></section>
+
+<section id="seva"><div class="card"><h2>🤝 सेवा संसार</h2><p>इस भक्ति वेबसाइट को किसी इच्छुक व्यक्ति के साथ साझा करना भी एक छोटा सहयोग हो सकता है।</p><button onclick="sharePage()">वेबसाइट शेयर करें</button><p class="small">यह वेबसाइट किसी प्रकार का दान नहीं माँगती।</p></div></section>
+
+<section id="social">
+<div class="card">
+<h2>📱 हमारे सोशल मीडिया</h2>
+<p>हमारे भक्ति वीडियो, Shorts और अपडेट देखने के लिए जुड़ें।</p>
+<div class="grid">
+<div class="card">
+<h3>▶️ YouTube चैनल</h3>
+<p>@Bhakti_Marg__Fan01</p>
+<a class="button" target="_blank" rel="noopener" href="https://www.youtube.com/@Bhakti_Marg__Fan01">चैनल खोलें</a>
+<a class="button secondary" target="_blank" rel="noopener" href="https://www.youtube.com/@Bhakti_Marg__Fan01?sub_confirmation=1">Subscribe करें</a>
+<a class="button secondary" target="_blank" rel="noopener" href="https://www.youtube.com/@Bhakti_Marg__Fan01/videos">सभी वीडियो देखें</a>
+<a class="button secondary" target="_blank" rel="noopener" href="https://www.youtube.com/@Bhakti_Marg__Fan01/shorts">YouTube Shorts देखें</a>
+</div>
+<div class="card">
+<h3>📘 Facebook पेज</h3>
+<p>Facebook पर भी हमसे जुड़ें।</p>
+<a class="button" target="_blank" rel="noopener" href="https://www.facebook.com/share/1QxKBk914J/">Facebook खोलें</a>
+</div>
+</div>
+<p class="small">वीडियो YouTube पर खुलेंगे। यह स्वतंत्र भक्ति फैन पेज है।</p>
+</div>
+</section>
+
+<section id="gallery">
+  <div class="card">
+    <h2>🌸 दिव्य दर्शन फोटो गैलरी</h2>
+    <p>14 श्रेणियों में Wikimedia Commons से सार्वजनिक रूप से उपलब्ध तस्वीरें लोड होंगी। हर श्रेणी में अधिकतम 10 तस्वीरें दिखाई जाएँगी। उपलब्ध तस्वीरों की संख्या स्रोत पर निर्भर करेगी।</p>
+    <p class="small">तस्वीर पर टैप करने से उसका मूल स्रोत खुलेगा। कलाकार/फोटोग्राफर और लाइसेंस की जानकारी जहाँ उपलब्ध होगी, वहीं दिखाई जाएगी।</p>
+    <input id="gallerySearch" type="search" placeholder="🔎 फोटो खोजें — जैसे राधा, कृष्ण, मंदिर" oninput="filterGallery()">
+    <div id="galleryStatus" class="gallery-status">फोटो लोड करने के लिए नीचे दिए बटन को दबाएँ।</div>
+    <button onclick="loadDevotionalGallery()">📷 140 फोटो तक लोड करें</button>
+  </div>
+  <div id="galleryGroups" class="gallery-groups"></div>
+</section>
+
+</main>
+<footer>
+<div class="card">
+<h2>🌸 राधे राधे 🌸</h2>
+<h3>SHRI VRINDAVAN BHAKTI DHAM</h3>
+<p>प्रेम • सेवा • भक्ति • नाम-स्मरण</p>
+<p>🙏 भक्ति और सदाचार के मार्ग पर आपका स्वागत है।</p>
+<div class="row">
+<button onclick="showPage('home')">🏠 होम</button>
+<button onclick="showPage('vachan')">🌺 अनमोल वचन</button>
+<button onclick="showPage('jaap')">📿 नाम जाप</button>
+<button onclick="showPage('gallery')">🖼️ दर्शन गैलरी</button>
+<button onclick="showPage('social')">📱 सोशल मीडिया</button>
+</div>
+<div class="divider"></div>
+<p><b>निर्माण एवं प्रस्तुति</b></p>
+<p>✨ JAYPRATAP VISHWAKARMA ✨</p>
+<p class="small">यह एक स्वतंत्र फैन पेज है। इसका प्रेमानंद जी महाराज या उनके आधिकारिक संस्थान से कोई आधिकारिक संबंध या प्रतिनिधित्व नहीं है। नाम, चित्र और वीडियो के अधिकार उनके संबंधित स्वामियों के पास हैं।</p>
+<p class="small">© 2026 SHRI VRINDAVAN BHAKTI DHAM | सभी अधिकार संबंधित अधिकारधारकों के सुरक्षित हैं।</p>
+<p>🌷 राधे राधे 🌷</p>
+</div>
+</footer>
+<script>
+const pages=[["home","होम"],["vachan","अनमोल वचन"],["jaap","नाम जाप"],["bhakti","भक्ति संसार"],["suvidha","भक्त सुविधाएँ"],["parivar","भक्त परिवार"],["live","Live Satsang"],["qa","प्रश्न-उत्तर"],["vrat","व्रत / एकादशी"],["radio","भजन Radio"],["wall","Wallpaper"],["seva","सेवा"],["gallery","दर्शन गैलरी"],["social","सोशल मीडिया"]];
+let current="home",count=Number(localStorage.getItem("jaapCount")||0),goal=Number(localStorage.getItem("jaapGoal")||108);
+const $=id=>document.getElementById(id);
+function navBuild(){ $("nav").innerHTML=pages.map(([id,label])=>`<button data-page="${id}" class="${id===current?'active':''}" onclick="showPage('${id}')">${label}</button>`).join("");}
+function showPage(id){current=id;document.querySelectorAll("main section").forEach(s=>s.classList.toggle("active",s.id===id));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));window.scrollTo({top:0,behavior:"smooth"});}
+function setTheme(name){
+  const allowed=["light","dark","radha","krishna","vrindavan","lotus","saffron","forest","royal","sunrise","lavender","royalblue","divine","golden"];
+  if(!allowed.includes(name))name="light";
+  document.body.dataset.theme=name;
+  document.body.classList.toggle("dark",name==="dark");
+  localStorage.setItem("siteTheme",name);
+  const picker=$("themePicker");
+  if(picker)picker.value=name;
+}
+function applySavedTheme(){
+  setTheme(localStorage.getItem("siteTheme") || (localStorage.getItem("theme")==="dark"?"dark":"light"));
+}
+function toggleTheme(){
+  setTheme(document.body.dataset.theme==="dark"?"light":"dark");
+}
+function toggleLanguage(){alert("इस संस्करण में मुख्य सामग्री हिंदी में है; पूर्ण अंग्रेज़ी अनुवाद अगला विकास चरण है।");}
+async function sharePage(){let data={title:document.title,text:"राधे राधे 🌸 प्रेमानंद जी महाराज भक्ति धाम",url:location.href};try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(location.href);alert("लिंक कॉपी हो गया।");}}catch(e){}}
+const quotes=[
+"नाम जप करो, सब काम अपने आप बन जाएंगे।","जो राधा रानी पर छोड़ देता है, उसका कभी बुरा नहीं होता।","दुख में भी जो राधे राधे बोल दे, उसका दुख आधा हो जाता है।","भगवान को पाने के लिए बड़ा नहीं, सच्चा बनना पड़ता है।","जिसने नाम जप पकड़ लिया, उसने सब कुछ पा लिया।","टेंशन मत लो, राधा रानी ने सब पहले से लिख रखा है।","रोना है तो भगवान के लिए रो, दुनिया के लिए नहीं।","मन को जीत लिया तो संसार जीत लिया।","प्रेम ही सबसे बड़ी भक्ति है।","हर सांस में राधे राधे हो, तो जीवन ही वृंदावन है।",
+"जहाँ प्रेम है, वहाँ सेवा अपने-आप जन्म लेती है।","मन को अच्छे विचारों और अच्छे कर्मों में लगाएँ।","सच्ची भक्ति में दिखावा नहीं, सरलता होती है।","कठिन समय में धैर्य और विश्वास बनाए रखें।","हर दिन किसी के लिए एक अच्छा काम करें।","वाणी मधुर रखें और व्यवहार में करुणा रखें।","नाम-स्मरण मन को एकाग्र करने का सुंदर अभ्यास है।","दूसरों की गलती से पहले अपनी भूल देखें।","कृतज्ञता से मन में संतोष बढ़ता है।","प्रेम बाँटने से कम नहीं होता।",
+"सेवा का अवसर मिले तो विनम्रता से स्वीकार करें।","अहंकार कम हो तो संबंधों में मिठास आती है।","क्रोध के समय मौन और धैर्य सहायक होते हैं।","अपने कर्तव्य को ईमानदारी से निभाएँ।","सत्संग अच्छे विचारों की प्रेरणा देता है।","किसी का अपमान न करें।","सच्चाई और दया जीवन के सुंदर गुण हैं।","हर सुबह नई शुरुआत का अवसर है।","मन भटके तो धीरे से ध्यान वापस नाम पर लाएँ।","भक्ति में नियमितता छोटे कदमों से आती है।",
+"क्षमा करना मन को हल्का कर सकता है।","दूसरों की खुशी में प्रसन्न होना भी प्रेम है।","लोभ से दूर रहकर संतोष का अभ्यास करें।","समय का सदुपयोग करें।","माता-पिता और बड़ों का आदर करें।","प्रकृति और जीवों के प्रति दया रखें।","अच्छी संगति अच्छे संस्कार जगाती है।","संकट में विवेक और धैर्य बनाए रखें।","कर्म में ईमानदारी रखें, फल की चिंता कम करें।","हर दिन थोड़ा समय आत्मचिंतन को दें।",
+"भक्ति का मार्ग सरलता और प्रेम से सुगम होता है।","किसी की सहायता बिना प्रशंसा की इच्छा के करें।","मन में आशा और व्यवहार में नम्रता रखें।","विचारों को शुद्ध रखने का अभ्यास करें।","सुनना भी प्रेम और सम्मान का रूप है।","छोटी-छोटी खुशियों के लिए धन्यवाद दें।","दूसरों से तुलना करने के बजाय स्वयं को बेहतर बनाएँ।","अच्छे शब्द किसी का दिन बदल सकते हैं।","धैर्य रखकर सही प्रयास करते रहें।","हर जीव में सम्मान और करुणा का भाव रखें।",
+"आलस्य छोड़कर शुभ कार्य आज ही शुरू करें।","भोजन और संसाधनों का आदर करें।","किसी जरूरतमंद की मदद अपनी क्षमता के अनुसार करें।","सच्चा मित्र वही जो अच्छे मार्ग की प्रेरणा दे।","मन की शांति के लिए सरल दिनचर्या बनाएँ।","गलती हो तो स्वीकार कर सुधारें।","प्रेम में अधिकार नहीं, आदर भी आवश्यक है।","बिना सोचे कठोर शब्द न कहें।","दूसरों के समय और सीमाओं का सम्मान करें।","अपने वचन का मान रखें।",
+"अच्छे कर्म जीवन में सकारात्मकता लाते हैं।","नाम-स्मरण के साथ अपने कर्तव्य भी निभाएँ।","आशा रखें और प्रयास जारी रखें।","विनम्रता ज्ञान को सुंदर बनाती है।","दया और सत्य को जीवन में स्थान दें।","मन अशांत हो तो कुछ पल शांत बैठें।","हर दिन कुछ नया अच्छा सीखें।","सेवा में छोटा-बड़ा नहीं, भाव महत्वपूर्ण है।","किसी की निंदा से बचें।","अपने परिवार के साथ प्रेम से समय बिताएँ।",
+"ईर्ष्या की जगह प्रेरणा चुनें।","बोलने से पहले सोचें कि शब्द कैसे लगेंगे।","कठिनाई स्थायी नहीं होती; धैर्य रखें।","साफ मन और साफ व्यवहार अपनाएँ।","दूसरों की सफलता पर शुभकामना दें।","अपने लक्ष्य के लिए नियमित अभ्यास करें।","भक्ति के साथ करुणा और सदाचार भी रखें।","अच्छी आदतें धीरे-धीरे जीवन बदलती हैं।","किसी को छोटा समझकर व्यवहार न करें।","सत्य बोलें, पर बोलने का ढंग भी मधुर रखें।",
+"अपने मन को व्यर्थ चिंता से बार-बार वापस वर्तमान में लाएँ।","विश्वास के साथ विवेक भी रखें।","किसी की सहायता करते समय उसकी गरिमा बनाए रखें।","क्षमता के अनुसार दान या सेवा करें, दिखावा नहीं।","प्रार्थना के साथ कर्म करना भी आवश्यक है।","सकारात्मक संगति चुनें।","अपनी भूलों से सीखना आगे बढ़ना है।","हर दिन कृतज्ञता के तीन कारण याद करें।","सभी के प्रति शुभभाव रखें।","शांति की शुरुआत अपने व्यवहार से करें।",
+"मनुष्य का मूल्य उसके अच्छे कर्मों से झलकता है।","प्रेम और अनुशासन साथ चल सकते हैं।","धैर्य रखिए, सीखने की प्रक्रिया को समय दें।","अपनी जिम्मेदारियों से मुँह न मोड़ें।","भलाई का काम चुपचाप भी सुंदर होता है।","संसार में रहते हुए अपने मूल्यों को याद रखें।","दूसरों को सुनना भी एक सेवा है।","हर दिन नाम-स्मरण के लिए थोड़ा समय निकालें।","विनम्र रहकर भी दृढ़ रहा जा सकता है।","राधे राधे कहें और अपने दिन को शुभ कर्मों से सजाएँ।"
+];
+let favorites=JSON.parse(localStorage.getItem("favorites")||"[]");
+function renderQuotes(){let q=($("quoteSearch").value||"").toLowerCase();$("quotes").innerHTML=quotes.map((t,i)=>({t,i})).filter(x=>x.t.toLowerCase().includes(q)).map(({t,i})=>`<div class="quote"><p>${i+1}. ${t}</p><div class="quote-actions"><button onclick="favorite(${i})">${favorites.includes(i)?"❤️":"♡"}</button><button onclick="copyText(${i})">कॉपी</button><button onclick="shareQuote(${i})">शेयर</button><button onclick="downloadQuote(${i})">फोटो डाउनलोड</button></div></div>`).join("")||"<p>कोई वचन नहीं मिला।</p>";}
+function favorite(i){
+  favorites=favorites.includes(i)?favorites.filter(x=>x!==i):[...favorites,i];
+  localStorage.setItem("favorites",JSON.stringify(favorites));
+  renderQuotes();
+  renderFavoriteQuotes();
+}
+function renderFavoriteQuotes(){
+  const root=$("favoriteQuotes");
+  if(!root)return;
+  root.innerHTML=favorites.map(i=>`<div class="quote"><p>${quotes[i]||""}</p><button onclick="favorite(${i})">❤️ पसंद से हटाएँ</button></div>`).join("")||"<p>अभी कोई पसंदीदा वचन सेव नहीं है। ऊपर ♡ दबाकर वचन जोड़ें।</p>";
+}
+async function copyText(i){try{await navigator.clipboard.writeText(quotes[i]);alert("कॉपी हो गया।")}catch(e){prompt("कॉपी करें:",quotes[i]);}}
+async function shareQuote(i){let t=quotes[i]+" — राधे राधे 🌸";try{if(navigator.share)await navigator.share({text:t});else{await navigator.clipboard.writeText(t);alert("कॉपी हो गया।")}}catch(e){}}
+function downloadQuote(i){drawCard(quotes[i],"vachan-"+(i+1)+".png")}
+function drawCard(text,file){let c=document.createElement("canvas");c.width=1080;c.height=1350;let x=c.getContext("2d");let g=x.createLinearGradient(0,0,1080,1350);g.addColorStop(0,"#fff0f4");g.addColorStop(1,"#f7dfb4");x.fillStyle=g;x.fillRect(0,0,1080,1350);x.strokeStyle="#9d315f";x.lineWidth=12;x.strokeRect(35,35,1010,1280);x.textAlign="center";x.fillStyle="#9d315f";x.font="bold 66px sans-serif";x.fillText("राधे राधे 🌸",540,230);x.fillStyle="#382735";x.font="bold 48px sans-serif";wrapCanvas(x,text,540,590,850,75);x.fillStyle="#9d315f";x.font="36px sans-serif";x.fillText("प्रेमानंद जी महाराज भक्ति धाम",540,1160);x.fillStyle="#7a6570";x.font="25px sans-serif";x.fillText("स्वतंत्र भक्ति फैन पेज",540,1215);let a=document.createElement("a");a.download=file;a.href=c.toDataURL("image/png");a.click();}
+function wrapCanvas(x,t,cx,y,max,line){let words=t.split(" "),s="",lines=[];for(let w of words){let test=s+w+" ";if(x.measureText(test).width>max&&s){lines.push(s.trim());s=w+" "}else s=test;}if(s)lines.push(s.trim());lines.forEach((v,i)=>x.fillText(v,cx,y+i*line));}
+function countJaap(){count++;if(count>108){count=1;completeMala()}$("count").textContent=count;localStorage.setItem("jaapCount",count);updateJaap();}
+function completeMala(){let d=new Date().toISOString().slice(0,10),h=JSON.parse(localStorage.getItem("jaapHistory")||"{}");h[d]=(h[d]||0)+108;localStorage.setItem("jaapHistory",JSON.stringify(h));$("malaMessage").textContent="राधे राधे, आपकी एक माला पूरी हुई 🙏";renderHistory();}
+function resetMala(){count=0;localStorage.setItem("jaapCount",0);$("count").textContent=0;updateJaap();$("malaMessage").textContent="नई माला शुरू करें।";}
+function saveGoal(){goal=Number($("goal").value);localStorage.setItem("jaapGoal",goal);updateJaap();}
+function updateJaap(){ $("count").textContent=count;$("goal").value=goal;let today=JSON.parse(localStorage.getItem("jaapHistory")||"{}")[new Date().toISOString().slice(0,10)]||0;let total=today+count;$("goalProgress").style.width=Math.min(100,total/goal*100)+"%";$("goalText").textContent=`आज का रिकॉर्ड: ${total} / ${goal}`;renderJaapReport();}
+function takeVow(){$("vowText").textContent=`आज मैं ${goal} बार नाम-स्मरण का संकल्प लेता/लेती हूँ।`;localStorage.setItem("jaapVow",$("vowText").textContent);}
+function renderHistory(){let h=JSON.parse(localStorage.getItem("jaapHistory")||"{}");$("history").innerHTML=Object.keys(h).sort().reverse().slice(0,7).map(d=>`<p>${d}: ${h[d]} जाप</p>`).join("")||"अभी कोई पूरी माला दर्ज नहीं है।";}
+function renderJaapReport(){
+  const h=JSON.parse(localStorage.getItem("jaapHistory")||"{}");
+  const today=new Date().toISOString().slice(0,10);
+  const partial=Number(localStorage.getItem("jaapCount")||0);
+  const todayTotal=(Number(h[today])||0)+partial;
+  const days=Object.keys(h).filter(d=>Number(h[d])>0);
+  if(todayTotal>0&&!days.includes(today))days.push(today);
+  const values=Object.values(h).map(Number);
+  values.push(todayTotal);
+  $("reportToday").textContent=todayTotal;
+  $("reportTotal").textContent=Object.values(h).reduce((a,b)=>a+(Number(b)||0),0)+partial;
+  $("reportDays").textContent=days.length;
+  $("reportBest").textContent=Math.max(0,...values);
+}
+async function setReminder(){if(!("Notification"in window)){alert("इस ब्राउज़र में नोटिफिकेशन उपलब्ध नहीं हैं।");return;}let p=await Notification.requestPermission();alert(p==="granted"?"अनुमति मिल गई। यह पेज अभी रिमाइंडर शेड्यूल नहीं कर सकता; नियमित सूचना के लिए इसे खुला रखना होगा।":"अनुमति नहीं मिली।");}
+function saveDiary(){localStorage.setItem("bhaktiDiary",$("diary").value);$("diaryStatus").textContent="डायरी इस डिवाइस में सेव हो गई।";}
+function downloadDiary(){let b=new Blob([$("diary").value],{type:"text/plain"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="meri-bhakti-diary.txt";a.click();URL.revokeObjectURL(a.href);}
+const daily=["आज किसी एक व्यक्ति से प्रेम और सम्मान से बात करें।","आज कुछ समय शांत मन से नाम-स्मरण करें।","आज किसी की छोटी-सी सहायता करें।","आज क्रोध के समय धैर्य का अभ्यास करें।","आज अपने परिवार के प्रति कृतज्ञता व्यक्त करें."];
+const vows=["आज मैं मधुर वाणी बोलने का प्रयास करूँगा/करूँगी।","आज मैं किसी की सहायता करूँगा/करूँगी।","आज मैं कुछ समय नाम-स्मरण करूँगा/करूँगी।","आज मैं किसी की निंदा से बचूँगा/बचूँगी।"];
+let homeThoughtIndex=0;
+function nextHomeThought(){
+  homeThoughtIndex=(homeThoughtIndex+1)%daily.length;
+  $("homeDailyThought").textContent=daily[homeThoughtIndex];
+}
+function speakHomeThought(){
+  const text=$("homeDailyThought").textContent.trim();
+  if(!text){
+    alert("आज का विचार अभी उपलब्ध नहीं है।");
+    return;
+  }
+  if(!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)){
+    alert("इस ब्राउज़र में आवाज़ की सुविधा उपलब्ध नहीं है।");
+    return;
+  }
+
+  const synth=window.speechSynthesis;
+  synth.cancel();
+
+  const msg=new SpeechSynthesisUtterance(text);
+  msg.lang="hi-IN";
+  msg.rate=0.9;
+  msg.pitch=1;
+
+  const speakNow=()=>{
+    const voices=synth.getVoices();
+    const hindiVoice=voices.find(v=>/^hi([-_]|$)/i.test(v.lang));
+    if(hindiVoice) msg.voice=hindiVoice;
+    synth.speak(msg);
+  };
+
+  const voices=synth.getVoices();
+  if(voices.length){
+    speakNow();
+  }else{
+    let finished=false;
+    const startSpeaking=()=>{
+      if(finished)return;
+      finished=true;
+      synth.removeEventListener("voiceschanged",startSpeaking);
+      speakNow();
+    };
+    synth.addEventListener("voiceschanged",startSpeaking);
+    setTimeout(startSpeaking,1500);
+  }
+}
+async function copyHomeThought(){
+  const text=$("homeDailyThought").textContent.trim();
+  if(!text){alert("अभी कोई विचार उपलब्ध नहीं है।");return;}
+  try{
+    await navigator.clipboard.writeText(text);
+    alert("🌸 आज का भक्ति विचार कॉपी हो गया।");
+  }catch(e){alert("कॉपी नहीं हो पाया।");}
+}
+async function shareHomeThought(){
+  const text=$("homeDailyThought").textContent.trim();
+  if(!text)return;
+  try{
+    if(navigator.share){
+      await navigator.share({title:"आज का भक्ति विचार",text:text,url:location.href});
+    }else if(navigator.clipboard){
+      await navigator.clipboard.writeText(text+"\n"+location.href);
+      alert("विचार और वेबसाइट लिंक कॉपी हो गए।");
+    }else{
+      alert(text);
+    }
+  }catch(e){}
+}
+function dailyInit(){
+  let n=Math.floor(Date.now()/86400000);
+  $("dailyMessage").textContent=daily[n%daily.length];
+  homeThoughtIndex=n%daily.length;
+  $("homeDailyThought").textContent=daily[homeThoughtIndex];
+  $("dailyVow").textContent=vows[n%vows.length];
+  $("todayDate").textContent=new Date().toLocaleDateString("hi-IN",{dateStyle:"full"});
+  renderDailyFavorites();
+}
+function saveDailyFavorite(){
+  const message=$("dailyMessage").textContent;
+  let saved=JSON.parse(localStorage.getItem("dailyFavorites")||"[]");
+  if(saved.some(item=>item.message===message)){
+    $("dailyFavoriteStatus").textContent="यह संदेश पहले से सेव है।";
+    return;
+  }
+  saved.unshift({message,date:new Date().toLocaleDateString("hi-IN")});
+  localStorage.setItem("dailyFavorites",JSON.stringify(saved));
+  $("dailyFavoriteStatus").textContent="❤️ संदेश सेव हो गया।";
+  renderDailyFavorites();
+}
+function renderDailyFavorites(){
+  const root=$("dailyFavorites");
+  if(!root)return;
+  const saved=JSON.parse(localStorage.getItem("dailyFavorites")||"[]");
+  root.innerHTML=saved.map((item,i)=>
+    `<div class="quote"><p>${item.message}</p><p class="small">${item.date}</p><button class="secondary" onclick="removeDailyFavorite(${i})">हटाएँ</button></div>`
+  ).join("")||"<p>अभी कोई संदेश सेव नहीं है।</p>";
+}
+function removeDailyFavorite(index){
+  let saved=JSON.parse(localStorage.getItem("dailyFavorites")||"[]");
+  saved.splice(index,1);
+  localStorage.setItem("dailyFavorites",JSON.stringify(saved));
+  renderDailyFavorites();
+}
+function saveDailyVow(){$("vowStatus").textContent="आज का संकल्प चुना गया: "+$("dailyVow").textContent;localStorage.setItem("dailyVow",$("vowStatus").textContent);}
+function saveStory(){let arr=JSON.parse(localStorage.getItem("bhaktiStories")||"[]");arr.push({name:$("storyName").value,text:$("storyText").value,date:new Date().toLocaleDateString("hi-IN")});localStorage.setItem("bhaktiStories",JSON.stringify(arr));$("storyStatus").textContent="आपका अनुभव इसी डिवाइस में सेव हुआ है; प्रकाशित नहीं हुआ।";$("storyText").value="";}
+function answerQuestion(){let q=$("question").value,answers={"मन शांत कैसे करें?":"कुछ पल रुकें, सहज श्वास लें, अपने विचार लिखें और किसी भरोसेमंद व्यक्ति से बात करें। नाम-स्मरण को शांत अभ्यास की तरह अपना सकते हैं।","नियमित नाम-जाप कैसे शुरू करें?":"अपनी सुविधा के अनुसार छोटा और नियमित समय चुनें। संख्या से अधिक सहजता और निरंतरता पर ध्यान दें।","क्रोध आने पर क्या करें?":"तुरंत प्रतिक्रिया देने से पहले विराम लें, पानी पिएँ और शांत होने पर बात करें।","सेवा कैसे करें?":"अपनी क्षमता के अनुसार घर, समुदाय, प्रकृति या जरूरतमंद व्यक्ति की निःस्वार्थ सहायता करें।"};$("answer").textContent=answers[q]||"प्रश्न चुनें।";}
+function saveQuestion(){let a=JSON.parse(localStorage.getItem("bhaktiQuestions")||"[]");a.push($("askText").value);localStorage.setItem("bhaktiQuestions",JSON.stringify(a));$("questionStatus").textContent="प्रश्न इसी डिवाइस में सेव हुआ है; कोई स्वचालित महाराज जी उत्तर नहीं दिया गया।";}
+function makeWallpaper(){drawCard($("wallText").value,"radhe-radhe-status.png");$("wallPreview").textContent="वॉलपेपर डाउनलोड शुरू हुआ।";}
+function downloadDevotionalWallpaper(index){
+  const designs=[
+    {title:"राधे राधे 🌸",message:"राधा नाम में ही प्रेम और शांति का अनुभव है।",a:"#ffe0ed",b:"#a83268"},
+    {title:"श्रीकृष्ण 🦚",message:"मुरली की धुन मन को भक्ति से भर देती है।",a:"#d8efff",b:"#245b9b"},
+    {title:"राधा रानी 🌺",message:"श्री राधे की कृपा सदा बनी रहे।",a:"#ffe5e8",b:"#bd527b"},
+    {title:"वृंदावन धाम 🛕",message:"वृंदावन की पावन रज को प्रणाम।",a:"#ffedcf",b:"#a65b32"},
+    {title:"नाम-स्मरण 📿",message:"हरि नाम का स्मरण मन को शांति देता है।",a:"#e2f2df",b:"#39764b"},
+    {title:"प्रेम और भक्ति ❤️",message:"प्रेम, सेवा और सद्भाव ही सच्ची भक्ति है।",a:"#ffe5d6",b:"#a94444"}
+  ];
+  const item=designs[index];
+  if(!item)return;
+  const c=document.createElement("canvas");
+  c.width=1080;c.height=1920;
+  const x=c.getContext("2d");
+  const g=x.createLinearGradient(0,0,1080,1920);
+  g.addColorStop(0,item.a);g.addColorStop(1,item.b);
+  x.fillStyle=g;x.fillRect(0,0,c.width,c.height);
+  x.globalAlpha=.16;x.fillStyle="#ffffff";
+  for(let i=0;i<9;i++){
+    x.beginPath();x.arc((i%3)*430+110,Math.floor(i/3)*620+150,115,0,Math.PI*2);x.fill();
+  }
+  x.globalAlpha=1;
+  x.strokeStyle="#ffffff";x.lineWidth=10;x.strokeRect(42,42,996,1836);
+  x.textAlign="center";x.fillStyle="#ffffff";
+  x.font="bold 76px sans-serif";x.fillText("🙏",540,360);
+  x.font="bold 82px sans-serif";x.fillText(item.title,540,650);
+  x.font="bold 48px sans-serif";
+  wrapCanvas(x,item.message,540,950,850,85);
+  x.font="38px sans-serif";x.fillText("राधे राधे ❤️",540,1510);
+  x.font="28px sans-serif";x.fillText("स्वतंत्र भक्ति फैन पेज",540,1600);
+  const a=document.createElement("a");
+  a.download="bhakti-wallpaper-"+(index+1)+".png";
+  a.href=c.toDataURL("image/png");a.click();
+  $("wallPreview").textContent=item.title+" वॉलपेपर डाउनलोड शुरू हुआ।";
+}
+function flowers(){if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;let f=document.createElement("span");f.className="flower";f.textContent=["🌸","🌼","🌺"][Math.floor(Math.random()*3)];f.style.left=Math.random()*100+"vw";f.style.fontSize=(14+Math.random()*15)+"px";document.body.appendChild(f);setTimeout(()=>f.remove(),7200);}
+
+const devotionalPhotoGroups = [
+  {title:"🙏 प्रेमानंद जी महाराज", query:'"Premanand Govind Sharan"'},
+  {title:"🌺 श्री राधा रानी", query:"Radha Rani Vrindavan deity"},
+  {title:"🦚 श्री राधा-कृष्ण", query:"Radha Krishna devotional painting"},
+  {title:"🪈 श्री कृष्ण जी", query:"Krishna Hindu deity painting"},
+  {title:"🛕 वृंदावन के मंदिर", query:"Vrindavan temple Banke Bihari Prem Mandir"},
+  {title:"🌸 फूल बंगला", query:"Vrindavan phool bangla flower temple decoration"},
+  {title:"📿 जाप और भक्ति", query:"Hindu japa mala prayer beads meditation"},
+  {title:"🌅 प्रेम मंदिर सुबह और शाम", query:"Prem Mandir Vrindavan night illumination sunrise"},
+  {title:"🛕 बाँके बिहारी मंदिर", query:"Banke Bihari Temple Vrindavan"},
+  {title:"🌺 राधा रानी बरसाना", query:"Radha Rani Temple Barsana"},
+  {title:"🌳 निधिवन दर्शन", query:"Nidhivan Vrindavan sacred forest"},
+  {title:"🦚 श्रीकृष्ण बाल लीलाएँ", query:"Baby Krishna Bal Leela devotional painting"},
+  {title:"🎉 जन्माष्टमी उत्सव", query:"Krishna Janmashtami celebration India"},
+  {title:"🪔 वृंदावन की आरती", query:"Vrindavan temple aarti ceremony"}
+];
+
+async function fetchCommonsPhotos(searchTerm) {
+  const params = new URLSearchParams({
+    action:"query", generator:"search", gsrsearch:searchTerm,
+    gsrnamespace:"6", gsrlimit:"10",
+    prop:"imageinfo", iiprop:"url|extmetadata", iiurlwidth:"640",
+    format:"json", origin:"*"
+  });
+  const response = await fetch("https://commons.wikimedia.org/w/api.php?" + params.toString());
+  if (!response.ok) throw new Error("फोटो स्रोत से जवाब नहीं मिला");
+  const data = await response.json();
+  return Object.values(data.query?.pages || {}).map(page => {
+    const info = page.imageinfo?.[0];
+    if (!info || !info.thumburl) return null;
+    const meta = info.extmetadata || {};
+    const clean = value => {
+      const box = document.createElement("div");
+      box.innerHTML = value?.value || "";
+      return (box.textContent || "").trim();
+    };
+    return {
+      title:page.title.replace(/^File:/,""),
+      image:info.thumburl,
+      source:info.descriptionurl,
+      artist:clean(meta.Artist) || "Wikimedia Commons",
+      license:clean(meta.LicenseShortName) || "लाइसेंस विवरण स्रोत पर देखें"
+    };
+  }).filter(Boolean);
+}
+
+async function loadDevotionalGallery() {
+  const status = $("galleryStatus");
+  const root = $("galleryGroups");
+  status.textContent = "🌸 तस्वीरें खोजी जा रही हैं... कृपया इंटरनेट चालू रखें।";
+  root.innerHTML = "";
+  let total = 0;
+  let failed = 0;
+  for (const group of devotionalPhotoGroups) {
+    const panel = document.createElement("div");
+    panel.className = "card";
+    const heading = document.createElement("h3");
+    heading.textContent = group.title;
+    const grid = document.createElement("div");
+    grid.className = "gallery-grid";
+    const note = document.createElement("p");
+    note.className = "gallery-status";
+    note.textContent = "लोड हो रहा है...";
+    panel.append(heading, note, grid);
+    root.appendChild(panel);
+    try {
+      const photos = await fetchCommonsPhotos(group.query);
+      if (!photos.length) {
+        note.textContent = "इस खोज में अभी तस्वीरें उपलब्ध नहीं मिलीं।";
+        continue;
+      }
+      note.textContent = photos.length + " तस्वीरें मिलीं।";
+      photos.forEach(photo => {
+        const item = document.createElement("article");
+        item.className = "gallery-item";
+        const link = document.createElement("a");
+        link.href = photo.source;
+        link.target = "_blank";
+        link.rel = "noopener";
+        const img = document.createElement("img");
+        img.loading = "lazy";
+        img.alt = photo.title;
+        img.src = photo.image;
+        link.appendChild(img);
+        const meta = document.createElement("div");
+        meta.className = "gallery-meta";
+        const name = document.createElement("div");
+        name.textContent = photo.title;
+        const artist = document.createElement("div");
+        artist.textContent = "फोटोग्राफर/कलाकार: " + photo.artist;
+        const license = document.createElement("div");
+        license.textContent = "लाइसेंस: " + photo.license;
+        const sourceLink = document.createElement("a");
+        sourceLink.href = photo.source;
+        sourceLink.target = "_blank";
+        sourceLink.rel = "noopener";
+        sourceLink.textContent = "मूल फोटो और लाइसेंस";
+        meta.append(name, artist, license, sourceLink);
+        item.append(link, meta);
+        grid.appendChild(item);
+        total++;
+      });
+    } catch (error) {
+      failed++;
+      note.textContent = "इस श्रेणी की तस्वीरें अभी लोड नहीं हो सकीं। बाद में फिर कोशिश करें।";
+    }
+  }
+
+  const localPhotos = [
+    {title:"🙏 प्रेमानंद जी महाराज – अनमोल वचन", src:"images/premanand-maharaj/maharaj-vachan.jpg"},
+    {title:"🌸 महाराज जी के साथ राधा-कृष्ण दर्शन", src:"images/premanand-maharaj/maharaj-radha-krishna.jpg"},
+    {title:"बाँके बिहारी मंदिर – फूल बंगला", src:"images/radha-krishna/Banke_Bihari_Mandir_Vrindavan_-_Phool_Bangla_Darshan.jpg.jpg"},
+    {title:"जन्माष्टमी उत्सव – 1", src:"images/janmashtami/Dhakeshwari_Temple_Janmashtami_Celebration_Dhaka_2021-08-30_PID-0027898_.jpg.jpg"},
+    {title:"जन्माष्टमी उत्सव – 2", src:"images/janmashtami/Janmashtami_celebration_at_Dhakeshwari_Temple_Dhaka_2021-08-30_PID-0027897_.jpg.jpg"},
+    {title:"जन्माष्टमी उत्सव – 3", src:"images/janmashtami/Janmashtami_celebration_at_Dhakeshwari_Temple_Dhaka_2021-08-30_PID-0027894_.jpg.jpg"},
+    {title:"जन्माष्टमी उत्सव – 4", src:"images/janmashtami/Dhakeshwari_Temple_Janmashtami_Celebration_Dhaka_2021-08-30_PID-0027895_.jpg.jpg"},
+    {title:"मथुरा की जन्माष्टमी", src:"images/janmashtami/Krishna_Janmashtami_celebrations_4_in_Mathura_India_1949.jpg.jpg"},
+    {title:"मंदिर की फूल सजावट", src:"images/temple-decoration/Flower_decoration_in_Rokdoba_Temple_Pune.jpg.jpg"}
+  ];
+
+  const localPanel = document.createElement("div");
+  localPanel.className = "card";
+  const localHeading = document.createElement("h3");
+  localHeading.textContent = "📁 मेरी स्थानीय भक्ति तस्वीरें";
+  const localGrid = document.createElement("div");
+  localGrid.className = "gallery-grid";
+
+  localPhotos.forEach(photo => {
+    const item = document.createElement("article");
+    item.className = "gallery-item";
+    const link = document.createElement("a");
+    link.href = photo.src;
+    link.target = "_blank";
+    link.rel = "noopener";
+    const img = document.createElement("img");
+    img.loading = "lazy";
+    img.alt = photo.title;
+    img.src = photo.src;
+    link.appendChild(img);
+    const meta = document.createElement("div");
+    meta.className = "gallery-meta";
+    meta.textContent = photo.title;
+    item.append(link, meta);
+    localGrid.appendChild(item);
+    total++;
+  });
+
+  localPanel.append(localHeading, localGrid);
+  root.appendChild(localPanel);
+
+  status.textContent = "लोड पूरा: " + total + " तस्वीरें दिखाई गईं।" +
+    (failed ? " " + failed + " श्रेणियों में नेटवर्क समस्या आई।" : "") +
+    " हर श्रेणी में अधिकतम 10 फोटो हैं; कुल संख्या Commons पर उपलब्ध तस्वीरों पर निर्भर है।";
+}
+
+navBuild();renderQuotes();renderFavoriteQuotes();renderHistory();dailyInit();updateJaap();$("homeQuote").textContent=quotes[new Date().getDate()%quotes.length];$("diary").value=localStorage.getItem("bhaktiDiary")||"";applySavedTheme();setInterval(flowers,1800);setTimeout(()=>{$("loader").style.opacity=0;setTimeout(()=>$("loader").remove(),450)},700);
+
+function filterGallery(){
+  const query = $("gallerySearch").value.trim().toLocaleLowerCase("hi");
+  document.querySelectorAll("#galleryGroups .gallery-item").forEach(item => {
+    item.style.display = item.textContent.toLocaleLowerCase("hi").includes(query) ? "" : "none";
+  });
+}
+
+</script>
+</body></html>
