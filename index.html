@@ -1731,7 +1731,8 @@ async function logoutBhakt(){
 }
 bhaktiAuth.onAuthStateChanged(user=>{
  currentBhakt = user || null;
- $("authOpenBtn").textContent = user ? "👤 मेरा अकाउंट" : "👤 Login / Register";
+ const authButton = $("authOpenBtn");
+ if(authButton) authButton.textContent = user ? "👤 मेरा अकाउंट" : "👤 Login / Register";
  if(user){
   $("authFormArea").classList.add("hidden");
   $("authLoggedArea").classList.remove("hidden");
