@@ -965,6 +965,15 @@ body.dark .audio-card {
     background:linear-gradient(135deg,#ffe28b,#c58a24);color:#172342
   }
 }
+
+.auth-overlay{position:fixed;inset:0;z-index:1200;background:#170b20b8;display:grid;place-items:center;padding:16px}
+.auth-overlay.hidden{display:none!important}
+.auth-box{width:min(100%,420px);max-height:90vh;overflow:auto;background:var(--paper);color:var(--ink);padding:22px;border-radius:22px;border:1px solid var(--line);box-shadow:0 20px 60px #0005}
+.auth-box h2{text-align:center}
+.auth-actions{display:flex;gap:8px;flex-wrap:wrap}
+.auth-actions button{flex:1}
+#authStatus{overflow-wrap:anywhere}
+
 </style>
 </head>
 <body>
@@ -985,6 +994,33 @@ body.dark .audio-card {
 <option value="divine">🌸 Radha-Krishna Divine</option>
 <option value="golden">🛕 Golden Vrindavan</option>
 </select><button class="secondary" onclick="toggleLanguage()">हिंदी / English</button><button class="secondary" onclick="sharePage()">↗ शेयर करें</button></div></header>
+
+<div id="authModal" class="auth-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+ <div class="auth-box">
+  <div class="row" style="align-items:center">
+   <h2 id="authTitle" style="flex:1">🙏 भक्त Login</h2>
+   <button class="secondary" type="button" onclick="closeAuthModal()">✕</button>
+  </div>
+  <p id="authStatus" class="small" aria-live="polite">राधे राधे! अपने अकाउंट में प्रवेश करें।</p>
+  <div id="authFormArea">
+   <label for="authName">नाम (Register के लिए)</label>
+   <input id="authName" type="text" maxlength="60" autocomplete="name" placeholder="अपना नाम">
+   <label for="authEmail">ईमेल</label>
+   <input id="authEmail" type="email" autocomplete="email" placeholder="name@example.com">
+   <label for="authPassword">पासवर्ड</label>
+   <input id="authPassword" type="password" minlength="6" autocomplete="current-password" placeholder="कम से कम 6 अक्षर">
+   <div class="auth-actions">
+    <button type="button" id="authSubmitBtn" onclick="submitAuth()">Login करें</button>
+    <button type="button" class="secondary" id="authModeBtn" onclick="toggleAuthMode()">नया Register</button>
+   </div>
+  </div>
+  <div id="authLoggedArea" class="hidden">
+   <p id="authUserInfo"></p>
+   <button type="button" onclick="logoutBhakt()">Logout करें</button>
+  </div>
+ </div>
+</div>
+
 <nav id="nav" style="display:none!important"></nav>
 <main>
 <section id="home" class="active">
@@ -1167,6 +1203,9 @@ body.dark .audio-card {
 <p>🌷 राधे राधे 🌷</p>
 </div>
 </footer>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 <script>
 const pages=[["home","होम"],["vachan","अनमोल वचन"],["jaap","नाम जाप"],["bhakti","भक्ति संसार"],["suvidha","भक्त सुविधाएँ"],["parivar","भक्त परिवार"],["live","Live Satsang"],["qa","प्रश्न-उत्तर"],["vrat","व्रत / एकादशी"],["radio","भजन Radio"],["wall","Wallpaper"],["seva","सेवा"],["gallery","दर्शन गैलरी"],["social","सोशल मीडिया"]];
 let current="home",count=Number(localStorage.getItem("jaapCount")||0),goal=Number(localStorage.getItem("jaapGoal")||108);
@@ -1201,6 +1240,12 @@ function toggleMorePages(){
   if(panel)panel.classList.toggle("open");
 }
 function showPage(id){
+  if(id === "jaap" && !currentBhakt){
+    pendingJaapOpen = true;
+    openAuthModal();
+    $("authStatus").textContent = "📿 जाप करने के लिए Login करें और जाप करें 🙏";
+    return;
+  }
   current=id;
   document.querySelectorAll("main section").forEach(s=>s.classList.toggle("active",s.id===id));
   document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));
@@ -1590,6 +1635,118 @@ function filterGallery(){
     item.style.display = item.textContent.toLocaleLowerCase("hi").includes(query) ? "" : "none";
   });
 }
+
+
+// Firebase Authentication
+const firebaseConfig = {
+ apiKey: "AIzaSyC2MZA7OOSXngmWTJxYymPRaGiHatmhZEE",
+ authDomain: "shri-vrindavan-bhakti-dham.firebaseapp.com",
+ projectId: "shri-vrindavan-bhakti-dham",
+ storageBucket: "shri-vrindavan-bhakti-dham.firebasestorage.app",
+ messagingSenderId: "428080414346",
+ appId: "1:428080414346:web:529dac474e6ccc02b77773",
+ measurementId: "G-GDMT788SNV"
+};
+
+if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
+const bhaktiAuth = firebase.auth();
+const bhaktiDb = firebase.firestore();
+let authMode = "login";
+let currentBhakt = null;
+let pendingJaapOpen = false;
+
+function openAuthModal(){
+ $("authModal").classList.remove("hidden");
+}
+function closeAuthModal(){
+ $("authModal").classList.add("hidden");
+}
+function toggleAuthMode(){
+ authMode = authMode === "login" ? "register" : "login";
+ $("authTitle").textContent = authMode === "login" ? "🙏 भक्त Login" : "🌸 नया भक्त Register";
+ $("authSubmitBtn").textContent = authMode === "login" ? "Login करें" : "Register करें";
+ $("authModeBtn").textContent = authMode === "login" ? "नया Register" : "पहले से अकाउंट है? Login";
+ $("authName").classList.toggle("hidden", authMode !== "register");
+ $("authPassword").autocomplete = authMode === "login" ? "current-password" : "new-password";
+ $("authStatus").textContent = authMode === "login" ? "अपने अकाउंट में प्रवेश करें।" : "नया अकाउंट बनाने के लिए जानकारी भरें।";
+}
+function authErrorHindi(error){
+ const messages = {
+  "auth/invalid-email":"ईमेल सही नहीं है।",
+  "auth/user-not-found":"इस ईमेल से अकाउंट नहीं मिला।",
+  "auth/wrong-password":"पासवर्ड सही नहीं है।",
+  "auth/invalid-credential":"ईमेल या पासवर्ड सही नहीं है।",
+  "auth/email-already-in-use":"इस ईमेल से अकाउंट पहले से बना है।",
+  "auth/weak-password":"पासवर्ड कम से कम 6 अक्षर का रखें।",
+  "auth/network-request-failed":"इंटरनेट कनेक्शन जाँचें।",
+  "auth/too-many-requests":"थोड़ी देर बाद फिर प्रयास करें।"
+ };
+ return messages[error.code] || "अभी काम नहीं हुआ। कृपया जानकारी और इंटरनेट जाँचें।";
+}
+async function submitAuth(){
+ const email = $("authEmail").value.trim();
+ const password = $("authPassword").value;
+ const name = $("authName").value.trim();
+
+ if (!email || !password || (authMode === "register" && !name)){
+  $("authStatus").textContent = "कृपया सभी जरूरी जानकारी भरें।";
+  return;
+ }
+ if (authMode === "register" && name.length > 60){
+  $("authStatus").textContent = "नाम 60 अक्षरों से छोटा रखें।";
+  return;
+ }
+ $("authSubmitBtn").disabled = true;
+ $("authStatus").textContent = "कृपया प्रतीक्षा करें...";
+ try{
+  if (authMode === "register"){
+   const credential = await bhaktiAuth.createUserWithEmailAndPassword(email,password);
+   await credential.user.updateProfile({displayName:name});
+   await bhaktiDb.collection("users").doc(credential.user.uid).set({
+    displayName:name,
+    createdAt:firebase.firestore.FieldValue.serverTimestamp()
+   });
+   $("authStatus").textContent = "अकाउंट बन गया है। राधे राधे! 🙏";
+  }else{
+   await bhaktiAuth.signInWithEmailAndPassword(email,password);
+   $("authStatus").textContent = "Login सफल हुआ। राधे राधे! 🙏";
+  }
+ }catch(error){
+  $("authStatus").textContent = authErrorHindi(error);
+ }finally{
+  $("authSubmitBtn").disabled = false;
+ }
+}
+async function logoutBhakt(){
+ try{
+  await bhaktiAuth.signOut();
+  $("authStatus").textContent = "आप Logout हो गए हैं।";
+  $("authFormArea").classList.remove("hidden");
+  $("authLoggedArea").classList.add("hidden");
+  authMode = "login";
+  toggleAuthMode();
+ }catch(error){
+  $("authStatus").textContent = authErrorHindi(error);
+ }
+}
+bhaktiAuth.onAuthStateChanged(user=>{
+ currentBhakt = user || null;
+ $("authOpenBtn").textContent = user ? "👤 मेरा अकाउंट" : "👤 Login / Register";
+ if(user){
+  $("authFormArea").classList.add("hidden");
+  $("authLoggedArea").classList.remove("hidden");
+  $("authUserInfo").textContent = "नमस्ते, " + (user.displayName || user.email || "भक्त") + " 🙏";
+  $("authStatus").textContent = "आपका अकाउंट Login है।";
+  if(pendingJaapOpen){
+   pendingJaapOpen = false;
+   closeAuthModal();
+   showPage("jaap");
+  }
+ }else{
+  $("authFormArea").classList.remove("hidden");
+  $("authLoggedArea").classList.add("hidden");
+ }
+});
 
 </script>
 </body></html>
